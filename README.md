@@ -289,6 +289,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ankit Jha](https://ankitjha.vercel.app) [MERN stack developer]
 - [Ankit Maheshwari](https://ankytm.github.io) [Android Developer | Kotlin | Jetpack Compose | MVVM | Clean Architecture]
 - [Ankit Mohanty](https://ankitmohanty.vercel.app) [Software Developer]
+- [Ankit Parekh](https://ankit-parekh.org) [Frontend Architect | Principal Forward Deployed Engineer | Enterprise AI]
 - [Ankit Raj](https://neokit.app) [Full Stack Developer | Web & App | DevOps]
 - [Ankit Roy](https://ankit-roy.netlify.app) [Software | Backend | Bot Developer and AI Automation]
 - [Ankur Bag](https://www.ankurbag.tech) [Full Stack Dev with GenAI]
