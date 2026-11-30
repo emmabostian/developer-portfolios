@@ -2195,6 +2195,7 @@ This repo can serve as inspiration for your portfolio!
 - [Yevhen Makes](https://yevhenmakes.com) [Software Developer | mobile & web]
 - [Yoav](https://yoav.xyz)
 - [Yog Prajapati](https://www.yogprajapati.site) [AI/ML Engineer | Full Stack]
+- [Yogender](https://Yogender.me) [AI Systems & Full-Stack Developer]
 - [Yogesh Choudhary Paliyal](https://yogeshpaliyal.com)
 - [Yogesh Saini](https://saini-yogesh.github.io/Portfolio)
 - [Yogi Arif Widodo](https://yogiarifwidodo.my.id) [Full Stack Software Engineer]
@@ -2207,7 +2208,6 @@ This repo can serve as inspiration for your portfolio!
 - [Yush Bharti](https://aayushbharti.vercel.app) [Full Stack Developer | Freelancer]
 - [Yuvin Raja](https://yuvinraja.vercel.app)
 - [Yvan Noah](https://gigalab.tech)
-- [Yogender](https://Yogender.me) [AI Systems & Full-Stack Developer]
 
 ## Z
 
