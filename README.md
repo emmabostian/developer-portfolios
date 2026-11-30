@@ -1594,6 +1594,7 @@ This repo can serve as inspiration for your portfolio!
 
 ## R
 
+- [Raaju Pahlowan](https://raajupahlowan.github.io/) [Software Engineer | iOS Developer]
 - [Rabeeh](https://sayyedrabeeh.github.io/personal)
 - [Rabin Thami](https://www.rabinthami.com.np)
 - [Rachit Mangawa](https://rachit-mangawa.github.io) [Software Engineer | Systems & AI]
