@@ -2038,6 +2038,7 @@ This repo can serve as inspiration for your portfolio!
 - [Tuan Le Anh](https://tuanleanh.com) [Full Stack Developer]
 - [Tushar Kanjariya](https://tusharkanjariya.me) [Full Stack Developer]
 - [Tushar Singh Bisht](https://tusharsinghbisht.github.io)
+- [Tushar Singh](https://tusharsingh-sde.vercel.app) [AI/ML & Backend Systems Engineer | Agentic AI]
 - [Tushar Singh](https://tusharsingh110.github.io/My-Portfolio)
 - [Tushar Umbarkar](https://tusharumbarkar.space) [Software Engineer | GenAI & Agentic Systems]
 - [Tvoosai](https://www.tvoosai.dev) [Freelance Mobile, Web & Backend Developer]
