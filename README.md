@@ -2207,6 +2207,7 @@ This repo can serve as inspiration for your portfolio!
 - [Yush Bharti](https://aayushbharti.vercel.app) [Full Stack Developer | Freelancer]
 - [Yuvin Raja](https://yuvinraja.vercel.app)
 - [Yvan Noah](https://gigalab.tech)
+- [Yogender](https://Yogender.me) [AI Systems & Full-Stack Developer]
 
 ## Z
 
