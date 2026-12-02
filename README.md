@@ -530,6 +530,7 @@ This repo can serve as inspiration for your portfolio!
 - [Chamindu Wn](https://chamindu-wn.vercel.app) [Mern Stack Developer | Mobile App Developer (Flutter/ Kotlin/ React Native)| Full Stack Developer]
 - [Chandradithya Janaswami](https://chandradithya.dev) [Undergrad, SWE and OSC]
 - [Chandrakant Sharma](https://ichandrasharma.vercel.app) [Software Engineer | Remote Engineer]
+- [Chandrika Mohan](https://chandrikamohan.com) [Senior Full Stack Engineer | Team Lead]
 - [Chanhdai](https://chanhdai.com)
 - [Charan Reddy](https://charanreddy.qzz.io) [Student | Cyber Security]
 - [Charles Degraeuwe](https://charlesdegraeuwe.com) [Student | Full Stack Engineer]
