@@ -581,6 +581,7 @@ This repo can serve as inspiration for your portfolio!
 
 ## D
 
+- [Daan Wentink](https://webmaester.nl/) [Web Developer | Interactive Web Design]
 - [Dale French](https://dalefrench.dev)
 - [Dale Larroder](https://dalelarroder.com)
 - [Damian Markowski](https://damianmarkowski.com)
