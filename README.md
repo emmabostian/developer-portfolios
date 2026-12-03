@@ -862,6 +862,7 @@ This repo can serve as inspiration for your portfolio!
 - [Hariharan Narlakanti](https://portfolio-harin999s-projects.vercel.app) [AI Engineer | Backend Developer]
 - [Haris Priantury](https://harispriantury.netlify.app) [Web Developer]
 - [Haris](https://portfolio.haresmohd012.workers.dev) [DevOps Engineer | Full Stack Developer | Cloud Engineer]
+- [Harish Balaji R](https://harishbalajir.vercel.app) [CS Undergrad | Full Stack Developer]
 - [Harlon Garcia](https://harlon.netlify.app)
 - [Haroon Khalid](https://haronkhalid.github.io/portfolio) [Software Engineer & Digital Creator]
 - [Harsh Banka](https://harshbanka.tech) [Ai/Ml & Software Engineer]
