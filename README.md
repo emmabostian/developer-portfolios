@@ -141,6 +141,7 @@ This repo can serve as inspiration for your portfolio!
 - [Aditya Raj Srivastava](https://portfolio-lilac-eight-33.vercel.app) [Full Stack Developer]
 - [Aditya Raj](https://portfolio-mti1.vercel.app) [Low-Level Systems Research | AI & Applied Data Science]
 - [Aditya Seth](https://adityaseth.in) [Software Developer & DevOps Architect]
+- [Aditya Singh Rajput](https://adityasinghrajput.me) [AI/ML Engineer | Full-Stack Developer]
 - [Aditya Thakur](https://adityathakur.me) [Software Engineer | Full Stack Engineer]
 - [Aditya Verma](https://aditya-verma.me) [Young, Low-Level Systems Engineer / Rust Developer]
 - [Aditya Vikram Singh](https://www.adityavsingh.com)
