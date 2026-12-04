@@ -712,7 +712,7 @@ This repo can serve as inspiration for your portfolio!
 - [Elliot Négrel-Jerzy](https://bsodium.fr)
 - [Elmo Nickol](https://elmonickcool.vercel.app)
 - [Elon Feng](https://dinq.me/elonfeng) [AI Engineer]
-- [Emanuel Borges](https://emanueleborges.github.io) [Senior Full Stack, building with AI] *******
+- [Emanuel Borges](https://emanueleborges.github.io) [Senior Full Stack, building with AI]
 - [Emanuel Giraldo](https://emanuelgh.dev)
 - [Emanuel Lázaro](https://emanuellcs.vercel.app)
 - [Emilia Sonder](https://isemilia.vercel.app)
@@ -748,7 +748,7 @@ This repo can serve as inspiration for your portfolio!
 - [Fahed Khan](https://fahed-khan.vercel.app)
 - [Fahim Ahmed](https://fahim-cloud.vercel.app) [Full Stack Developer]
 - [Fahim Bin Amin](https://www.fahimbinamin.com)
-- [Fahyan](https://fahyan.vercel.app)[Software Developer  | Video Editor]
+- [Fahyan](https://fahyan.vercel.app)[Software Developer | Video Editor]
 - [Faishal Hakim](https://faishal24.my.id)
 - [Falak Gala](https://falakgala.dev) [AI Engineer | Full Stack & Next.js Developer]
 - [Farhan Segujja](https://farhansegujja.com) [Software Developer]
@@ -2061,6 +2061,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ujjal Sigdel](https://www.ujjalsigdel.com.np)
 - [Ujjwal Shukla](https://ujjwalportfolio2.vercel.app)[Full Stack Developer | Ui/Ux Designer]
 - [Ujjwal Soni](https://ujjwalsoni-portfolio.vercel.app) [Full Stack Developer]
+- [Ukashatu Abdullahi](https://ukashatu-portfolio.vercel.app) [Software Engineer | Backend Focused Full-Stack]
 - [Ulysse Pavloff](https://pavloffulysse.com)
 - [Umesh Nagare](https://umeshnagare.com)
 - [Ummay Maimona Chaman](https://ummaymaimonachaman.github.io/Myself_CHAMAN/) [AI Researcher | Full Stack Developer]
@@ -2235,4 +2236,3 @@ This repo can serve as inspiration for your portfolio!
 - [Zuned Aalim](https://zunedaalim.com) [Full Stack Web Developer]
 - [Zyon Tiangson](https://zyon-portfolio.vercel.app) [.Net Developer]
 - [Zzlly Potie](http://valentinpotie.github.io/portfolio)
-
