@@ -183,6 +183,11 @@
     "tagline": "Full Stack Web Developer | MERN Stack | AI Automation (n8n)"
   },
   {
+    "name": "Abdul Hanan",
+    "url": "https://funkyscientist.vercel.app",
+    "tagline": "Software Engineer"
+  },
+  {
     "name": "Abdul Jaber",
     "url": "https://ajseven.me"
   },
@@ -544,6 +549,11 @@
     "name": "Aditya Seth",
     "url": "https://adityaseth.in",
     "tagline": "Software Developer & DevOps Architect"
+  },
+  {
+    "name": "Aditya Singh Rajput",
+    "url": "https://adityasinghrajput.me",
+    "tagline": "AI/ML Engineer | Full Stack Developer"
   },
   {
     "name": "Aditya Thakur",
@@ -2198,6 +2208,11 @@
     "tagline": "Full Stack Software Engineer"
   },
   {
+    "name": "Brian Zhang",
+    "url": "https://brian-pz.vercel.app",
+    "tagline": "Software Engineer | Full Stack"
+  },
+  {
     "name": "Brianna Brockington",
     "url": "https://briannab1997.github.io/BBPortfolio/",
     "tagline": "Software Engineer | QA & Support"
@@ -2323,6 +2338,11 @@
     "name": "Chandrakant Sharma",
     "url": "https://ichandrasharma.vercel.app",
     "tagline": "Software Engineer | Remote Engineer"
+  },
+  {
+    "name": "Chandrika Mohan",
+    "url": "https://chandrikamohan.com",
+    "tagline": "Senior Full Stack Engineer | Team Lead"
   },
   {
     "name": "Chanhdai",
@@ -2534,6 +2554,11 @@
     "name": "César Gómez",
     "url": "https://cesargomez.dev",
     "tagline": "Senior Vue/Nuxt & Full Stack Engineer"
+  },
+  {
+    "name": "Daan Wentink",
+    "url": "https://webmaester.nl",
+    "tagline": "Web Developer | Interactive Web Design"
   },
   {
     "name": "Dale French",
@@ -3315,11 +3340,6 @@
     "url": "https://justfielding.com"
   },
   {
-    "name": "Fikri Izzuddin",
-    "url": "https://oyi77.github.io",
-    "tagline": "Technical Lead | System Architect & Web3"
-  },
-  {
     "name": "Fikri Rozan",
     "url": "https://fikrirozan.vercel.app",
     "tagline": "Full Stack Developer"
@@ -3492,11 +3512,6 @@
   {
     "name": "Gaurav Bansal",
     "url": "https://gaurav-bansal.vercel.app"
-  },
-  {
-    "name": "Gaurav Kashyap",
-    "url": "https://gauravgrv.vercel.app",
-    "tagline": "AI/ML Engineer | Full Stack Developer"
   },
   {
     "name": "Gaurav Rathva",
@@ -3734,6 +3749,11 @@
     "name": "Haris",
     "url": "https://portfolio.haresmohd012.workers.dev",
     "tagline": "DevOps Engineer | Full Stack Developer | Cloud Engineer"
+  },
+  {
+    "name": "Harish Balaji R",
+    "url": "https://harishbalajir.vercel.app",
+    "tagline": "CS Undergrad | Full Stack Developer"
   },
   {
     "name": "Harlon Garcia",
@@ -6168,6 +6188,11 @@
     "tagline": "Data Analyst | SQL | Power BI | Python | Azure"
   },
   {
+    "name": "Nazarii Lesniak",
+    "url": "https://nazarii-lesniak-dev.vercel.app/en",
+    "tagline": "Software Engineer | React, Next.js, TypeScript"
+  },
+  {
     "name": "Nazia Shehnaz Joynab",
     "url": "https://geek-a-byte.github.io"
   },
@@ -6972,6 +6997,11 @@
     "url": "https://quintwessels.com"
   },
   {
+    "name": "Raaju Pahlowan",
+    "url": "https://raajupahlowan.github.io",
+    "tagline": "Software Engineer | iOS Developer"
+  },
+  {
     "name": "Rabeeh",
     "url": "https://sayyedrabeeh.github.io/personal"
   },
@@ -7097,6 +7127,11 @@
     "name": "Rakesh Kannepelli",
     "url": "https://portfolio-ruby-tau-62.vercel.app",
     "tagline": "AI / ML and Full Stack Developer"
+  },
+  {
+    "name": "Rakesh",
+    "url": "https://rakeshportfolio07.netlify.app",
+    "tagline": "Computer Science Student | AI / Web developer"
   },
   {
     "name": "Rakibul Hossain",
@@ -8560,10 +8595,6 @@
     "url": "https://fourtonfish.com"
   },
   {
-    "name": "Stefan Topalovic",
-    "url": "https://www.stefantopalovic.com"
-  },
-  {
     "name": "Stephanie Lin",
     "url": "https://lin-stephanie.github.io"
   },
@@ -8637,11 +8668,6 @@
     "name": "Sujan Bhatta",
     "url": "https://sujanbhatta.tech",
     "tagline": "AI Product Engineer | LLM Systems & React Native"
-  },
-  {
-    "name": "Sujeeth Sundarajan Rajkumar",
-    "url": "https://sujeethsr.com",
-    "tagline": "AI Engineer | Software Engineer"
   },
   {
     "name": "Sulayman Bowles",
@@ -9000,11 +9026,6 @@
     "url": "https://ubeyidah.tech"
   },
   {
-    "name": "Uday Ahire",
-    "url": "https://udayahireexe.vercel.app",
-    "tagline": "Design Engineer | Frontend Developer"
-  },
-  {
     "name": "Uday Bagda",
     "url": "https://terminal-portfolio-seven-black.vercel.app"
   },
@@ -9034,6 +9055,11 @@
     "name": "Ujjwal Soni",
     "url": "https://ujjwalsoni-portfolio.vercel.app",
     "tagline": "Full Stack Developer"
+  },
+  {
+    "name": "Ukashatu Abdullahi",
+    "url": "https://ukashatu-portfolio.vercel.app",
+    "tagline": "Software Engineer | Backend Focused Full Stack"
   },
   {
     "name": "Ulysse Pavloff",
@@ -9197,11 +9223,6 @@
   {
     "name": "Vatsal Bhavsar",
     "url": "https://vatsal.lol/portfolio/"
-  },
-  {
-    "name": "Vatsal Patel",
-    "url": "https://vatsalpatel.vercel.app",
-    "tagline": "Software Developer | Ai/Ml Engineer"
   },
   {
     "name": "Vatsal Shah",
@@ -9627,6 +9648,11 @@
     "name": "Yog Prajapati",
     "url": "https://www.yogprajapati.site",
     "tagline": "AI/ML Engineer | Full Stack"
+  },
+  {
+    "name": "Yogender",
+    "url": "https://Yogender.me",
+    "tagline": "AI Systems & Full Stack Developer"
   },
   {
     "name": "Yogesh Choudhary Paliyal",
