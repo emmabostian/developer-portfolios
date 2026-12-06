@@ -18,6 +18,7 @@ Hopefully this repo can serve as a source of inspiration for your portfolio!
 ## A
 
 - [Aabar Khan](https://aabaarkhan.quippedai.com/)
+- [Aryan Maurya](https://portfolio.amsrworld.com/) [ Full Stack Developer & Ethical Hacker ]
 - [Aabid Ahmed](https://sawad.framer.website/)
 - [Aabraham James](https://seera.framer.website/)
 - [Aakash Rajbanshi](https://aakashrajbanshi.com.np/) [Flutter Developer]
