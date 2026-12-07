@@ -138,7 +138,7 @@ This repo can serve as inspiration for your portfolio!
 - [Aditya Pillai](https://adityapillai.dev) [Computer Science Undergraduate | SWE Intern]
 - [Aditya Poojary](https://adityapoojary.dev) [Software Developer]
 - [Aditya Punmiya](https://adityapunmiya.com) [Software Engineer]
-- [Aditya Rahmad](https://adxxya30.vercel.app) [Software Developer]
+- [Aditya Rahmad](https://adityazxxx.vercel.app) [Software Developer]
 - [Aditya Raj Srivastava](https://portfolio-lilac-eight-33.vercel.app) [Full Stack Developer]
 - [Aditya Raj](https://portfolio-mti1.vercel.app) [Low-Level Systems Research | AI & Applied Data Science]
 - [Aditya Seth](https://adityaseth.in) [Software Developer & DevOps Architect]
