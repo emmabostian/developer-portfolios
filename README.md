@@ -915,6 +915,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ian Lunn](https://ianlunn.co.uk) [Frontend Developer | Responsive Web Specialist]
 - [Ibrahim Hizlioglu](https://www.ibrahimhizlioglu.com)
 - [Ifaz Md Zahin](https://ifazzahin.vercel.app) [Full Stack Developer | ML Engineer]
+- [Ignazio Crocchiolo](https://grithat.dev) [CS Student, Former Software Engineer | C, C++, Terminal Tools]
 - [Igor Clauss](https://igorclauss.de) [Full Stack Developer]
 - [Ilan Lenzner](https://ilans.net) [Creative Technologist & Design Engineer]
 - [Ilham Riski Wibowo](http://ilhamriski.com) [Full Stack Developer]
