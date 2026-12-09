@@ -1376,6 +1376,7 @@ This repo can serve as inspiration for your portfolio!
 - [Mukul Chugh](https://mukulchugh.com)
 - [Muneeb Rehman](https://muna-portfolio-2k26.vercel.app) [Creative Developer & AI Builder]
 - [Munyaradzi Mzite](https://munyaradzimzite.vercel.app)[AI Graphics Engineer]
+- [Musa Ali](https://musaali.vercel.app) [Full Stack Developer | AI Agents & Web3]
 - [Mustafa Yalçın](https://mylcin.vercel.app) [Front-End Developer]
 - [Mustapha El Alamy](https://alamy.vercel.app) [Full Stack Software Engineer]
 - [Mustapha Nkhili](https://mustapha-nkhili.web.app)
