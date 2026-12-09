@@ -1092,9 +1092,10 @@ This repo can serve as inspiration for your portfolio!
 - [Kenzy Codex](https://kenzycodex.vercel.app) [Software Developer | Backend Engineer]
 - [Ketuman Vishwakarma](https://k2maan.vercel.app)
 - [Kevin Bogagne](https://kevinbg.vercel.app) [Software Engineer]
-- [Kevin Iglesias](https://iglesiaskevinralphbusiness.github.io) [Font-end Developer]
+- [Kevin Iglesias](https://iglesiaskevinralphbusiness.github.io) [Front-end Developer]
 - [Kevin Nguyen](https://kevinbkdev.vercel.app) [Software Engineer | Blockchain Enthusiast]
 - [Kevin Oliveira](https://kevinoliveira.com.br) [Front-end | UI Designer]
+- [Khadija Shiraz](https://codegrey4-software-dev-portfolio.vercel.app) [Software Developer]
 - [Khaled Ahmed](https://khaled.is-a.dev)
 - [Khang Nguyen](https://khangnd.info)
 - [Khizar Fareed](https://khizarfareed.netlify.app) [Engineer]
