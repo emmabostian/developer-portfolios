@@ -1716,6 +1716,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ryan Ma](https://yutengma.me/work-experience) [SoC Power Engineer At Apple]
 - [Ryan Maclean](http://ryanmaclean.com)
 - [Ryan Pereira](http://ryanpereira.me)
+- [Rifqi Banu Safingi](https://rifqibanusafingi.vercel.app/) [Software Developer | Game Developer]
 
 ## S
 
