@@ -1298,6 +1298,7 @@ This repo can serve as inspiration for your portfolio!
 - [Melvin Biju](https://melvinbiju.vercel.app) [Full Stack Dev | Graphic Designer]
 - [Melvin Prince](https://melvinprince.io)
 - [Melvyn Malherbe](https://melvynx.com)
+- [Merdekiyos Tasew](https://merdekiyos-tasew-portofolio.vercel.app/) [Full-Stack & Software Engineer | C#, Next.js, Flutter, TypeScript]
 - [Mertcan Kose](https://mertcankose.vercel.app)
 - [Michael Hoffmann Mokkapps](https://mokkapps.de)
 - [Michael King](https://www.mikeking.dev) [Frontend Developer]
