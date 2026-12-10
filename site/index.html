@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description"
+    content="Searchable, sortable, and paginated directory of developer portfolios indexed from the community list.">
+  <title>devfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./styles.css?v=5">
+</head>
+
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to directory</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="." class="site-brand">devfolio</a>
+      <nav aria-label="Repository links" class="header-nav">
+        <a href="https://github.com/emmabostian/developer-portfolios" target="_blank"
+          rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/emmabostian/developer-portfolios/blob/master/CONTRIBUTING.md" target="_blank"
+          rel="noopener noreferrer">Submit yours</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="main-heading">
+      <div class="hero-copy">
+        <h1 id="main-heading" tabindex="-1">devfolio</h1>
+        <p class="hero-subtitle">Personal websites and engineering portfolios indexed from the open-source list</p>
+      </div>
+      <dl class="hero-stats" aria-label="Directory summary">
+        <div class="hero-stat">
+          <dt>Indexed sites</dt>
+          <dd id="total-count" class="stat-value">…</dd>
+        </div>
+        <div class="hero-stat">
+          <dt>Updated</dt>
+          <dd id="generated-meta" class="stat-value">…</dd>
+        </div>
+      </dl>
+    </section>
+
+    <search class="controls-panel" aria-label="Search and filter portfolios">
+      <form id="controls-form" class="controls-grid" action="." method="get" novalidate>
+        <div class="control-group control-search">
+          <label for="search-input">Search</label>
+          <div class="search-input-wrap">
+            <div class="search-field">
+              <svg class="search-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input id="search-input" name="q" type="search" autocomplete="off" autocorrect="off" autocapitalize="none"
+                spellcheck="false" enterkeyhint="search" placeholder="Name, specialty, or domain">
+              <kbd id="search-shortcut" class="keycap" aria-hidden="true">/</kbd>
+            </div>
+            <button type="button" id="clear-search" class="btn btn-secondary btn-clear" hidden
+              aria-label="Clear search query">
+              Clear
+            </button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="sort-order">Sort</label>
+          <select id="sort-order" name="sort">
+            <option value="newest">Newest to oldest</option>
+            <option value="oldest">Oldest to newest</option>
+            <option value="az">Name (A–Z)</option>
+            <option value="za">Name (Z–A)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="per-page">Per page</label>
+          <div class="per-page-wrap">
+            <select id="per-page" name="perPagePreset">
+              <option value="25" selected>25 per page</option>
+              <option value="50">50 per page</option>
+              <option value="75">75 per page</option>
+              <option value="100">100 per page</option>
+              <option value="custom">Custom</option>
+            </select>
+            <div id="custom-per-page-wrap" class="custom-per-page" hidden>
+              <label for="custom-per-page" class="visually-hidden">Custom items per page (1 to 500)</label>
+              <input id="custom-per-page" name="perPage" type="number" min="1" max="500" step="1" inputmode="numeric"
+                value="25" placeholder="25" aria-describedby="custom-per-page-hint">
+              <span id="custom-per-page-hint" class="field-hint">1–500</span>
+            </div>
+          </div>
+          <p id="custom-per-page-error" class="field-error" role="status" hidden>Enter a number from 1 to 500</p>
+        </div>
+      </form>
+      <div id="letter-filter" class="letter-filter" role="group" aria-label="Filter by starting letter"></div>
+    </search>
+
+    <div class="results-toolbar">
+      <p id="results-summary" class="results-summary" aria-live="off">Loading directory…</p>
+      <p id="live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></p>
+      <div class="results-actions">
+        <span id="page-indicator" class="page-indicator" hidden></span>
+        <button type="button" id="reset-all" class="btn btn-quiet" hidden>Reset</button>
+      </div>
+    </div>
+
+    <div id="loading-state" class="status-card" role="status" aria-busy="true">
+      <p>Loading portfolio directory…</p>
+      <noscript>
+        <p>JavaScript is required to search, sort, and paginate this directory. You can browse the full list in <a
+            href="https://github.com/emmabostian/developer-portfolios/blob/master/README.md">README.md</a>.</p>
+      </noscript>
+    </div>
+
+    <div id="error-banner" class="status-card status-error" role="alert" hidden>
+      <h2>Could not load portfolio data</h2>
+      <p id="error-message">Unable to fetch the directory index.</p>
+      <button type="button" id="retry-load" class="btn btn-primary">Retry</button>
+    </div>
+
+    <ul id="portfolio-list" class="portfolio-grid" role="list" aria-label="Portfolio items"></ul>
+
+    <div id="empty-state" class="status-card" hidden>
+      <h2>No matching portfolios</h2>
+      <p id="empty-message">Try a different keyword or reset your filters</p>
+      <button type="button" id="empty-reset" class="btn btn-primary">Reset filters</button>
+    </div>
+
+    <nav id="pagination-nav" class="pagination" aria-label="Pagination" hidden>
+      <button type="button" id="prev-page" class="btn btn-secondary">Previous</button>
+      <div id="page-numbers" class="page-numbers"></div>
+      <button type="button" id="next-page" class="btn btn-secondary">Next</button>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Inspired by <a href="https://twitter.com/ASpittel" target="_blank" rel="noopener noreferrer">Ali Spittel</a>,
+        maintained in <a href="https://github.com/emmabostian/developer-portfolios" target="_blank"
+          rel="noopener noreferrer">developer-portfolios</a>
+      </p>
+      <p class="footer-note">Updated automatically from <code>README.md</code></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js?v=5"></script>
+</body>
+
+</html>
