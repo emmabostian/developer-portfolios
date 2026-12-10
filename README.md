@@ -1899,6 +1899,7 @@ This repo can serve as inspiration for your portfolio!
 - [Shiva Raj Paudel](https://shivarajpaudel.com.np)
 - [Shivam Garg](https://shivamgarg82.github.io/Portfolio)
 - [Shivam Kashyap](https://shivampro.vercel.app)
+- [Shivam Mahajan](https://shivammahajan.com) [Software Engineer | Backend & Open Source]
 - [Shivam Raj](https://shivxmr.netlify.app)
 - [Shivesh Chaturvedi](https://shivesh1606.github.io/portfolio)
 - [Shivram Sambhus](https://shivi.io)
