@@ -231,6 +231,7 @@ This repo can serve as inspiration for your portfolio!
 - [Althruist](https://althruist.fyi) [Game Developer]
 - [Alucard](https://dg.aluc.me) [Full Stack Engineer | AI, Founder]
 - [Alvalens](https://www.alvalens.my.id)
+- [Álvaro Rodríguez Saborit](https://www.alvarodriguezsabor.it) [Software Developer | Full Stack & Integrations]
 - [Aman Anku](http://amananku26.github.io)
 - [Aman Bam](https://my-portfolio-d7jf.vercel.app) [Full Stack Developer]
 - [Aman Kumar Jha](https://Amanbuilds.me) [AI Engineer & Full Stack Developer]
