@@ -1670,6 +1670,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ridoy Dey](https://iamridoydey.me) [Devops & Cloud Engineer | python, bash, go, Docker, CI/CD, Kubernetes, aws, azure, azure devops]
 - [Ridwan Ajanaku](https://olakunle.dev) [Frontend Software Engineer]
 - [Rifat Ishtiyak](https://rifat-ishtiyak.web.app)
+- [Rifqi Banu Safingi](https://rifqibanusafingi.vercel.app/) [Software Developer | Game Developer]
 - [Rifqisakha](https://www.rifqisakha.my.id) [Frontend Developer, Designer, Ui/Ux]
 - [Rihan Mulla](https://portfolio-frontend-eight-blond.vercel.app) [Full Stack Developer]
 - [Riley Shaw](https://rileyjshaw.com)
@@ -1716,7 +1717,6 @@ This repo can serve as inspiration for your portfolio!
 - [Ryan Ma](https://yutengma.me/work-experience) [SoC Power Engineer At Apple]
 - [Ryan Maclean](http://ryanmaclean.com)
 - [Ryan Pereira](http://ryanpereira.me)
-- [Rifqi Banu Safingi](https://rifqibanusafingi.vercel.app/) [Software Developer | Game Developer]
 
 ## S
 
