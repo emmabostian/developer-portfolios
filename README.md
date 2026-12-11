@@ -1838,7 +1838,7 @@ This repo can serve as inspiration for your portfolio!
 - [Sayan Pramanik](https://sayanpramanik2012.github.io/Portfolio)
 - [Sayandeep Majumdar](https://sayandeepmajumdar.github.io) [Software Engineer]
 - [Sayantan Basu](https://sayantan-basu.vercel.app)
-- [Sayed Anowar](https://sayedanowar.netlify.app) [Freelance Web Developer]
+- [Sayed Anowar](https://sayedanowar.vercel.app)
 - [Sayeed Joy](https://sayeedjoy.com) [Software Engineer | .NET Core, React, Next.js]
 - [Sayeed Shorif](https://sayeeed-shorif.vercel.app) [FrontEnd Web Developer]
 - [Sayyed](https://sayyedrabeeh.github.io/portfoliyo/) [Full Stack Developer]
