@@ -247,6 +247,7 @@ This repo can serve as inspiration for your portfolio!
 - [Amir Sohail](http://portfolio.proaikit.com)
 - [Amisha Pandey](https://public-five-psi-47.vercel.app) [Software developer]
 - [Amit Sah](https://amit-sah.com.np) [Ios Developer | Backend Engineer (Node.Js, Llms) | Cloud Computing]
+- [Amitoshdeep Singh](https://amitosh.site) [Infrastructure & Application Developer | Next.js | Developer Tools]
 - [Amruth Pillai](https://amruthpillai.com)
 - [Ana Sá Oliveira](https://ana.is-a.dev)
 - [Anamuddin Ahmad](https://github.com/AnamuddinAhmad/Portfolio_1) [Software Engineer & Freelancer]
