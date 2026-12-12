@@ -1964,6 +1964,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ste O'Neill](https://steoneill.dev)
 - [Stefan Bohacek](https://fourtonfish.com)
 - [Stephanie Lin](https://lin-stephanie.github.io)
+- [Steve Odumbe](https://www.steveodumbe.works/) [Software Developer | Communication, Design & Digital Systems]
 - [Stimmie Web Portfolio](https://web.stimmie.dev) [Freelance Developer | Nuxt]
 - [Stuart Blackler](https://codewithstu.tv) [Principal Software Engineer | AWS | .NET]
 - [Subhajit Kar](https://next-portfolio-tan-ten.vercel.app) [Full Stack Developer]
