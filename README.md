@@ -624,6 +624,7 @@ This repo can serve as inspiration for your portfolio!
 - [Declan Chidlow](https://vale.rocks/portfolio) [Front-End Developer]
 - [Decoopman Nicolas](https://ncsdecoopman.github.io) [Data & DevOps]
 - [DeenFoool](https://deenfoool.github.io/portfolio/) [Software Developer | Windows Apps, Web Tools & Games]
+- [Deepak Chauhan](https://deepak-chauhan-portfolio-flax.vercel.app) [Full Stack Developer | React, Next.js & MERN]
 - [Deepak Chawla](https://deepak-chawla.com)
 - [Deepak Singh](https://deepaksingh.vercel.app)
 - [Deepak Terse](https://deepak-terse.github.io) [Technical Architect & AI Engineer]
