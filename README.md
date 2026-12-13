@@ -842,7 +842,7 @@ This repo can serve as inspiration for your portfolio!
 - [Guillermo Navarro](https://gnavarro.dev) [Software Engineer | Full Stack Developer | AWS & SaaS]
 - [Gunasree](https://gunasree-portfolio.vercel.app) [AI Engineer | Technical Expertise]
 - [Gunjan Ghate](http://techggdev.vercel.app) [Full Stack Web2/Web3 Developer]
-- [Gurveerpartap singh](https://gurveer.vercel.app) [FullStack Developer | Intern]
+- [Gurveerpartap singh](https://gurveer.vercel.app?utm_source=github) [FullStack Developer | Intern]
 - [Gustavo Gutierrez](https://gutierrez-cv.vercel.app) [Full Stack/Ai&Ml Developer]
 - [Guyon Emeric](https://emericguyon.com) [Freelance Full Stack Developer]
 - [Görkem Karamolla](https://gorkemkaramolla.com) [Software Engineer | Full Stack Developer]
