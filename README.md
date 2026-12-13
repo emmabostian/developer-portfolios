@@ -1694,7 +1694,7 @@ This repo can serve as inspiration for your portfolio!
 - [Robert Melcher](https://merox.dev) [Linux & Infrastructure Engineer | Homelab, Kubernetes]
 - [Robin Mastromari](http://robinmastromarino.com) [Ui/Ux Designer]
 - [Robiul Hasan](https://www.robiulhasan.dev)
-- [Rohit Fernantez](https://www.rfernz.biz) [AI ML Devloper | Founder | Designer]
+- [Rohit Fernantez](https://www.rfernz.biz) [AI ML Developer | Founder | Designer]
 - [Rohit Kumar Ranjan](https://rohitkumarranjan.in) [Cyber Security]
 - [Rohit Kumar Sahoo](https://rohitksahoo.vercel.app) [Systems Architect | Backend Developer]
 - [Rohit Kushwaha](https://rohitk06.vercel.app)
