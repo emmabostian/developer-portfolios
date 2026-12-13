@@ -14,7 +14,7 @@ This repo can serve as inspiration for your portfolio!
 
 [Developer Portfolios Website](https://6e87v.hatchboxapp.com)
 
-## Current Portfolio Count: 2130
+## Current Portfolio Count: 2131
 
 **Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i)
 | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s)
@@ -1743,7 +1743,8 @@ This repo can serve as inspiration for your portfolio!
 - [Sachin Goyal](https://www.sachingoyal.me) [Full Stack AI Engineer]
 - [Sachin Kumar](https://sachingg.me) [Cybersecurity Enthusiast]
 - [Sachin Srinivasan](https://s8sachin.github.io)
-- [Saeid Doroudi](https://saeiddoroudi.ir)
+- [Sadat Riyad](https://sadatriyad.com) [Software Engineer]
+-  [Saeid Doroudi](https://saeiddoroudi.ir)
 - [Safal Narshing Shrestha](https://safalnarshing.com.np) [ML/AI Engineer]
 - [Sagar Adulkar](https://sagar-adulkar.vercel.app)
 - [Sagar Betkar](https://sagarbetkar.netlify.app)
