@@ -1738,7 +1738,8 @@ This repo can serve as inspiration for your portfolio!
 - [Sachin Goyal](https://www.sachingoyal.me) [Full Stack AI Engineer]
 - [Sachin Kumar](https://sachingg.me) [Cybersecurity Enthusiast]
 - [Sachin Srinivasan](https://s8sachin.github.io)
-- [Saeid Doroudi](https://saeiddoroudi.ir)
+- [Sadat Riyad](https://sadatriyad.com) [Software Engineer]
+-  [Saeid Doroudi](https://saeiddoroudi.ir)
 - [Safal Narshing Shrestha](https://safalnarshing.com.np) [ML/AI Engineer]
 - [Sagar Adulkar](https://sagar-adulkar.vercel.app)
 - [Sagar Betkar](https://sagarbetkar.netlify.app)
