@@ -6,8 +6,11 @@ Strategy (two-phase):
      and catches dead/expired domains.
   2. GET request to every URL that survives phase 1. The page <title> is
      checked for gambling spam (a hijacked domain often serves it without
-     redirecting). When the final domain differs from the original, the page
-     body is also checked for parking keywords.
+     redirecting). Response headers are checked for parking services that
+     serve their page on the original domain. When the final domain differs
+     from the original, the page body is also checked for parking keywords.
+
+Links that loop or exceed urllib's redirect limit are flagged too.
 
 Usage:
   python src/check_parking_redirects.py                    # dry-run, prints report
@@ -17,6 +20,7 @@ Usage:
   python src/check_parking_redirects.py --timeout 10      # per-request timeout (default: 10)
 """
 import argparse
+import http.cookiejar
 import re
 import ssl
 import sys
@@ -39,6 +43,10 @@ PARKING_DOMAINS = {
     "domainnamesales.com", "domainagents.com", "squadhelp.com",
     "flippa.com", "epik.com",
 }
+
+# Matched against response headers. These services can serve their page on the
+# original domain, so the final URL never shows them.
+PARKING_HEADER_MARKERS = ("parklogic.com",)
 
 PARKING_PHRASES = [
     "domain for sale",
@@ -100,6 +108,17 @@ def _is_parking_domain(url: str) -> bool:
     return any(domain == p or domain.endswith("." + p) for p in PARKING_DOMAINS)
 
 
+def _parking_header(headers) -> str:
+    """Return the parking marker found in any response header, or ''."""
+    values = " ".join(headers.values()).lower()
+    return next((m for m in PARKING_HEADER_MARKERS if m in values), "")
+
+
+def _is_redirect_limit(error: urllib.error.HTTPError) -> bool:
+    """True if urllib gave up because of a redirect loop or a too-long chain."""
+    return 300 <= error.code < 400 and "infinite loop" in str(error.reason)
+
+
 def _has_parking_content(text: str) -> tuple:
     """Return (True, matched_phrase) or (False, '')."""
     lower = text.lower()
@@ -131,7 +150,12 @@ def _make_request(url: str, method: str, timeout: int) -> urllib.request.Request
 def _follow(url: str, method: str, timeout: int):
     """Open url, return (response, final_url). Raises on error."""
     req = _make_request(url, method, timeout)
-    resp = urllib.request.urlopen(req, timeout=timeout, context=_ssl_ctx())
+    # Keep cookies across redirects: some sites loop forever without them.
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPSHandler(context=_ssl_ctx()),
+        urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()),
+    )
+    resp = opener.open(req, timeout=timeout)
     return resp, resp.url
 
 
@@ -189,6 +213,12 @@ def check_url(url: str, timeout: int) -> dict:
             result["reason"] = f"GET redirects to parking domain: {_netloc(final_url)}"
             return result
 
+        marker = _parking_header(resp.headers)
+        if marker:
+            result["status"] = "ad"
+            result["reason"] = f"response headers point to a parking service: {marker}"
+            return result
+
         body = resp.read(65_536).decode("utf-8", errors="replace")
 
         matched, phrase = _has_gambling_title(body)
@@ -206,6 +236,10 @@ def check_url(url: str, timeout: int) -> dict:
                 result["reason"] = f"page contains parking keyword: \"{phrase}\""
                 return result
 
+    except urllib.error.HTTPError as e:
+        if _is_redirect_limit(e):
+            result["status"] = "ad"
+            result["reason"] = "redirect loop or too many redirects"
     except Exception:
         # Phase 2 failure is non-fatal — phase 1 passed, treat as ok
         pass
