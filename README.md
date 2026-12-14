@@ -2213,6 +2213,7 @@ This repo can serve as inspiration for your portfolio!
 - [Yog Prajapati](https://www.yogprajapati.site) [AI/ML Engineer | Full Stack]
 - [Yogender](https://Yogender.me) [AI Systems & Full Stack Developer]
 - [Yogesh Choudhary Paliyal](https://yogeshpaliyal.com)
+- [Yogesh K](http://ygsh.me/) [Software Developer | DevOps]
 - [Yogesh Saini](https://saini-yogesh.github.io/Portfolio)
 - [Yogi Arif Widodo](https://yogiarifwidodo.my.id) [Full Stack Software Engineer]
 - [Yohannes Getachew](https://johngech.netlify.app) [Full Stack Developer | Software Engineer]
