@@ -660,6 +660,7 @@ This repo can serve as inspiration for your portfolio!
 - [Dhruv Parmar](https://dhruvjs.com) [Full Stack / Frontend Developer]
 - [Dhruv Patel](https://dhruvpatelofficial.vercel.app)
 - [Dhruv Sathe](https://dhruv-alpha.vercel.app) [Software Engineer & Freelancer]
+- [Dhruv Suthar](https://dhrv.pw/) [Design Engineer | Interactive Interfaces and Developer Tools]
 - [Dhruva Bhat](https://dhruvabhat.netlify.app)
 - [Dhruva Bhattacharya](https://dhruvabhattacharya.github.io) [Software Engineer]
 - [Dhyey Bhandari](https://dhyeybhandari.vercel.app) [Full Stack Developer & Ui/Ux Designer]
