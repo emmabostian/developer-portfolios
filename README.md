@@ -1390,6 +1390,7 @@ This repo can serve as inspiration for your portfolio!
 - [Muzammil Khalil](https://muzammalkhalil.github.io/My-personal-Portfolio/) [Wordpress Dev]
 - [Mwaki Denis](https://mwakidenis.pages.dev) [Prompt AI]
 - [Mydhily](https://mydhily-mr.github.io/portfolio/) [Embedded Developer | Electronics]
+- [Moshiur Rahman](https://moshiurr.framer.website/) [Mobile App Developer, Backend Software Engineer]
 
 ## N
 
