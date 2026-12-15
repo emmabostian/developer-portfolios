@@ -27,6 +27,7 @@ This repo can serve as inspiration for your portfolio!
 
 - [Aaaabad Ahmed](https://sawad.framer.website) [Software Engineer]
 - [Aaabad Touk](https://aaabadcode.com) [AI Engineer]
+- [Aabad Ahmed](http://aaabad-portfolio-demo.vercel.app/) [Web Developer @Google]
 - [Aabraham James](https://seera.framer.website)
 - [Aabu Sayed](https://aabu-sayed-portfolio.vercel.app) [Software Engineer & Web Developer]
 - [Aadarsh Rai](https://aadarshrai.vercel.app) [AI Engineer]
