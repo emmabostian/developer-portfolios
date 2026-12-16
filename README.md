@@ -247,6 +247,7 @@ This repo can serve as inspiration for your portfolio!
 - [Amruth Pillai](https://amruthpillai.com)
 - [Ana Sá Oliveira](https://ana.is-a.dev)
 - [Anamuddin Ahmad](https://github.com/AnamuddinAhmad/Portfolio_1) [Software Engineer & Freelancer]
+- [Anand Pandey](https://anandpandey.me) [Software Engineer | Full-Stack & GenAI]
 - [Anand Thakkar](https://www.anandthakkar.com) [Software Developer & Tech Creator]
 - [Anandhasivam Sambathkumar](https://www.anandhasivam.indevs.in) [Full Stack Developer]
 - [Anandhu Sajan](https://anandhusajan.com) [Full Stack Developer | Cybersecurity & Network Forensics Specialist | UI/UX | NextJs • React Native • WordPress • Creative Designer]
