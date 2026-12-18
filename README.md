@@ -1725,7 +1725,7 @@ This repo can serve as inspiration for your portfolio!
 - [Rutik Kulkarni](https://www.crio.do/learn/portfolio/rutikkulkarni2001)
 - [Ryan Aguiar](https://my-portfolio-rho-indol-29.vercel.app)
 - [Ryan Burgess](http://ryanburgess.com)
-- [Ryan Chen](https://ryanyychen.github.io/portfolio) [Student]
+- [Ryan Chen](https://uuchen.dev) [Student]
 - [Ryan Fitton](https://ryanfitton.co.uk)
 - [Ryan Ma](https://yutengma.me/work-experience) [SoC Power Engineer At Apple]
 - [Ryan Maclean](http://ryanmaclean.com)
