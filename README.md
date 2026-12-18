@@ -160,6 +160,7 @@ This repo can serve as inspiration for your portfolio!
 - [Agrawal Pratham](https://agrawalpratham.in)
 - [Ahamed Kabeer](https://aktech27.github.io) [Mern Full Stack Developer]
 - [Aharon Zilberman](https://ahronsilv.dev) [Full Stack & React Native Engineer | Mobile Infrastructure, Native Integrations & AI-assisted Delivery]
+- [Ahmad Albarqawi](https://ahmadai.com) [CTO & Co-Founder | AI Engineer, MCP & Multi-Agent Systems]
 - [Ahmad Almory](https://ahmedalmory.github.io/portfolio)
 - [Ahmad Awais](https://ahmadawais.com)
 - [Ahmad Faraz](https://theahmadfaraz.com) [Full Stack Developer]
