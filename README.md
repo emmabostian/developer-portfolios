@@ -1318,6 +1318,7 @@ This repo can serve as inspiration for your portfolio!
 - [Mihir Chauhan](https://chauhan-mihir.vercel.app) [ML / AI Engineer | Data Science]
 - [Mike](https://mikegrid.com) [Independent Product Developer]
 - [Milan Milanovic](https://milan.milanovic.org)
+- [Min](https://tuanminh.dev) [Software Engineer]
 - [Min Khant Kyaw](https://min-khant-kyaw-portfolio.vercel.app) [Front-End Developer]
 - [Minmitha](https://minmitha.vercel.app)
 - [Mitul Savani](http://mitulsavani.com)
