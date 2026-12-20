@@ -1155,6 +1155,7 @@ This repo can serve as inspiration for your portfolio!
 - [Leandro Simões](https://lesimoes.dev)
 - [Lee Robinson](https://leerob.io)
 - [Lee Warrick](http://leewarrick.com)
+- [Lena Schaefer](https://lenaschaefer.me) [Operator | Builds AI tools and agents]
 - [Leo Ashcraft](https://leoashcraft.com) [Full Stack Software Developer | PHP, React, Astro]
 - [Leon Heuer](https://heuer.ovh)
 - [Leonardo Glorioso](https://crllect.dev) [Full Stack Developer | React, TS, Astro, Node, UI/UX]
