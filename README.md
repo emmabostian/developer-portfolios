@@ -536,7 +536,6 @@ This repo can serve as inspiration for your portfolio!
 - [Charles Degraeuwe](https://charlesdegraeuwe.com) [Student | Full Stack Engineer]
 - [Charles Ouimet](https://ouimet.info) [Backend Developer]
 - [Charles Pustejovsky Iii](https://cpustejovsky.com)
-- [Chen Haibo](https://www.mediainsight360.com) [Developer | Audio/Video Analysis]
 - [Chetan Mahajan](https://chetanmahajan.vercel.app) [Software Developer]
 - [Chetan Padia](https://chetbox.com)
 - [Chetanya Kandhari](https://availchet.github.io)
@@ -1286,6 +1285,7 @@ This repo can serve as inspiration for your portfolio!
 - [Md Rashid](https://md-rashid.vercel.app) [Software Developer]
 - [Md Sarfaraz Alam](https://mdsaifedu.eu.cc/3D-portfolio/) [Full Stack DevOps Engineer]
 - [Md Usman Ansari](https://mdusmanansari.netlify.app)
+- [MediaInsight](https://www.mediainsight360.com) [Developer | Audio/Video Analysis]
 - [Meeran Ahmed](https://meeran-portfolio.antideploy.app) [Full Stack Developer]
 - [Meet Prajapati](https://meetprajapati.com) [Lead Mobile Engineer | Android, AI, Flutter, React Native]
 - [Mehdi Ali](https://exoo25.github.io)
