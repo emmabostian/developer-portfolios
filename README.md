@@ -2007,6 +2007,7 @@ This repo can serve as inspiration for your portfolio!
 - [Syed Syab Ahmad Link Tree](https://linktr.ee/syedsyab)
 - [Syed Syab Ahmad Portfolio](https://syab.tech)
 - [Syed Zain Ul Abideen](https://www.szain.co) [Full Stack Developer]
+- [Subhrajeet Biswas](https://subhuitech.xyz/) [Full Stack Developer]
 
 ## T
 
