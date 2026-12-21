@@ -1750,6 +1750,7 @@ This repo can serve as inspiration for your portfolio!
 - [Sagar Khurana](https://hellosagar.vercel.app)
 - [Sagar Mude](https://sagarmude.netlify.app)
 - [Sahib Hernández](https://www.presoftcore.com) [Software Engineer & Music Producer]
+- [Sahil Arora](https://sahil-arora-76.github.io/sahil) [Full Stack Engineer | AI Chatbots, Voice Agents & LLM Backends]
 - [Sahil Bajaj](https://sahilbajajkaportfolio.vercel.app) [Full Stack Developer]
 - [Sahil Bhatane](https://sahilbhatane.vercel.app) [Ai/Ml Engineer]
 - [Sahil Kapoor](https://sahilkapoor.com)
