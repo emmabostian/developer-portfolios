@@ -1918,6 +1918,7 @@ This repo can serve as inspiration for your portfolio!
 - [Shreyansh Agarwal](https://shreyanshportfolio.in) [Backend Developer | Python, Java & AI Tools]
 - [Shreyas Raviprakash](https://portfolio-vfee.vercel.app) [Full Stack Developer]
 - [Shubhadeep Mahapatra](https://shubhadeepsec.github.io) [Cybersecurity]
+- [Shubhadip Bhowmik](https://shubhadipbhowmik.in) [Software Developer | Product Builder]
 - [Shubham 404](https://shubham-404.vercel.app) [Crafting Code with Purpose | Student]
 - [Shubham Chaturvedi](https://shu8ham.netlify.app)
 - [Shubham Dey](https://shubhamdey01.github.io) [Student | AI/ML | Data Science]
