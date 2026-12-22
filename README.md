@@ -821,6 +821,7 @@ This repo can serve as inspiration for your portfolio!
 - [Gerardo Perrucci](https://gperrucci.com)
 - [Ghazi Khan](https://ghazikhan.in)
 - [Ghom Krosmonaute](https://ghomkrosmonaute.github.io/?game)
+- [Ghoza Nada Iqbal](https://godza.site) [Developer Relations | Smart Contract & Backend Engineer]
 - [Ghulam Ahmed](https://gahmed.com)
 - [Ghulam Mujtaba](https://ghulammujtaba.com)
 - [Gianluca Fiore](http://gianlucafiore.it)
