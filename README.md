@@ -378,6 +378,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ashutosh Pandey](https://about.ashutoshcodes.in) [Backend Developer | Llm And Agentic Ai Engineer | Langchain Expert]
 - [Ashwin Hariharan](https://ashwinhariharan.com/software-engineering) [Full Stack Developer]
 - [Ashzaeen Fatmi Khan](https://www.ashzaeen.com) [Software Developer | Product Thinker]
+- [Asif Alam](https://asifalam.dev) [Lead Engineer | Mobile, Web & Backend]
 - [Asif Javed](https://asifjaved.dev) [Software Engineer]
 - [Asmaa Abdul-Amin](https://asmaa.dev) [Software Engineering Student | Full Stack Developer]
 - [Aster Li](https://asterjuneli.com)
