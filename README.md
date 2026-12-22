@@ -165,6 +165,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ahmed Allali](https://portfolio-ahmed-allalis-projects.vercel.app) [Front-End Developer | ahallali.duckdns.org]
 - [Ahmed Malik](https://ahmed-m-portfolio.vercel.app) [Software Engineer | QA & Project Coordination]
 - [Ahmed Nassar](https://ahmednassar7.github.io) [Software Engineer]
+- [Ahmed Saad](https://ahmedevsaad.com/en/) [Freelance WordPress & WooCommerce Developer]
 - [Ahmed Tokyo](https://ahmedtokyo.com) [Senior Software Engineer | Ai]
 - [Ahmet Eren Odacı](https://ahmete.ren)
 - [Aishani Pachauri](https://aishanipach.netlify.app)
