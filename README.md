@@ -708,6 +708,7 @@ This repo can serve as inspiration for your portfolio!
 - [Eduardo Calvo López](https://educalvolopez.com) [AI Design Engineer | UI Engineering, Design Systems]
 - [Efuwape Ayomide Oreoluwa](https://eaoreoluwa.netlify.app) [Full Stack Developer | Software Engineer]
 - [Egor Galiy](https://egor.digital) [Design Engineer | Three.js, WebGL]
+- [Egor Kalinin](https://kalinin.ai) [Software Engineer | AI Infrastructure, Python]
 - [Ekaterine Mitagvaria](https://ekaterine-mitagvaria.vercel.app)
 - [Elango](https://elangodev.com)
 - [Electric Magic Factory](https://electricmagicfactory.com/en)
