@@ -850,6 +850,7 @@ This repo can serve as inspiration for your portfolio!
 
 ## H
 
+- [Habeeb Rahman](https://habeebkasite.vercel.app) [Project Coordinator | Experience, Design, Product]
 - [Hafeez Mohamad](https://www.haffee.dev) [Software Engineer | Full Stack Developer | AI Engineer]
 - [Hafid Ziti](https://www.hafidziti.dev)
 - [Hafiq Iqmal](https://hafiq.dev) [Software Engineer | Backend & API Engineering | DevSecOps]
