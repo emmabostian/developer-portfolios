@@ -2093,6 +2093,7 @@ This repo can serve as inspiration for your portfolio!
 - [Utkarsh Aggarwal](https://utkarshaggarwal.vercel.app)
 - [Utkarsh Maurya](https://utkarshs-terminal.netlify.app)
 - [Utkarsh Satav](https://utkarshsatav.netlify.app) [Full Stack Developer]
+- [Utkarsh Singhal](https://utkarsh-singhal.is-a.dev) [Software Engineer]
 - [Utsav Adhikari](https://utsavadhikari07.com.np) [Full Stack Developer]
 - [Utsav Ghimire](https://www.utsavghimire.com.np)
 - [Utsav Gupta](https://portfolio-84ka.vercel.app) [AI & LLM Automation Developer]
