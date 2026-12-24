@@ -1508,6 +1508,7 @@ This repo can serve as inspiration for your portfolio!
 
 ## P
 
+- [Perrin Yong](https://perrinyong.com/en/) [Cross-Platform Software Engineer & Builder | AI Agents, Knowledge Networks & Interactive Star Map]
 - [PRAS Samin](https://pras.me) [Software Engineer | Full Stack Developer]
 - [Paal Stakvik](https://paalss.vercel.app)
 - [Pablo Conejos](https://www.pabloconejos.dev)
