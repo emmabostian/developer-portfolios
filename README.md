@@ -1191,6 +1191,7 @@ This repo can serve as inspiration for your portfolio!
 - [Lukasz Kups](https://lukaszkups.net)
 - [Luke Liukonen](https://liukonen.dev) [Senior Software Engineer | Technical Lead, AI Strategy, Infrastructure]
 - [Luís Oliveira](https://lo-devpage.netlify.app)
+- [Lynx](https://blog.lynxflow.co/en) [AI Engineer | Tech Blogger]
 
 ## M
 
