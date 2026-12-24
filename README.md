@@ -1113,6 +1113,7 @@ This repo can serve as inspiration for your portfolio!
 - [Khushboo Mundada](https://khushm.netlify.app) [Data Scientist]
 - [Khushi Khurana](https://www.khushikhurana.tech) [AI & ML Engineer]
 - [Kim Carl Macapayad](https://kcmacapayad-portfolio.vercel.app) [Computer Engineer | SEO-Focused Front-End Developer]
+- [Kimkorng Mao](https://kimkorngmao.com)
 - [Kiran Poudel](https://pkiran.com.np)
 - [Kishor Jeyachandran](https://kishorrj.vercel.app)
 - [Kishor Marasini](https://kishormarasini.com.au) [Software Developer]
@@ -1155,7 +1156,7 @@ This repo can serve as inspiration for your portfolio!
 - [Le Duong Hung Thinh](https://thinh.io.vn) [Front-End Engineer]
 - [Leandro Qazuor Asrilevich](https://qazuor.com) [Full Stack Developer (Frontend-Focused)]
 - [Leandro Simões](https://lesimoes.dev)
-- [Lee Robinson](https://leerob.io)
+- [Lee Robinson](https://leerob.com)
 - [Lee Warrick](http://leewarrick.com)
 - [Lena Schaefer](https://lenaschaefer.me) [Operator | Builds AI tools and agents]
 - [Leo Ashcraft](https://leoashcraft.com) [Full Stack Software Developer | PHP, React, Astro]
@@ -2212,6 +2213,7 @@ This repo can serve as inspiration for your portfolio!
 - [Yaksh Bambhroliya](https://yakshcore.vercel.app) [Full Stack Developer]
 - [Yared Tekileselassie](https://yared.vercel.app)
 - [Yaroslav Lebedenko](https://portfolio-nailheart.vercel.app)
+- [Yash Banka](https://www.yashbanka.com)
 - [Yash Datir](https://yashdatir.github.io/profile-os)
 - [Yash Johri](https://yash1200.github.io)
 - [Yash Nandvana](https://yashnandvana.in) [Full Stack Developer | Software Engineer]
