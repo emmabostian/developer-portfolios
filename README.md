@@ -1046,7 +1046,7 @@ This repo can serve as inspiration for your portfolio!
 - [Juan Benito](https://juanbenito.vercel.app) [Full Stack Web Developer]
 - [Juan Diaz](https://jpdiaz.dev)
 - [Juan Gomes Macario](https://crashunix.nl) [Senior Full Stack Developer]
-- [Juan Ignacio Werkalec](https://juaniw.com) [Senior Full-Stack Engineer, UI-first | React, Next.js, TypeScript]
+- [Juan Ignacio Werkalec](https://juaniw.com/?utm_source=github&utm_medium=referral&utm_campaign=developer-portfolios) [Senior Full-Stack Engineer, UI-first | React, Next.js, TypeScript]
 - [Juan Pablo Jimenez](https://juanpablojimenez.dev) [Front-End Developer]
 - [Jubin Ayoob](https://web-portfolio-jubin369.vercel.app)
 - [Judicaël Ahyi](https://judicael-ahyi.com)
