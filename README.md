@@ -1545,6 +1545,7 @@ This repo can serve as inspiration for your portfolio!
 - [Pawaret Meungkaew](https://www.pawaret.dev)
 - [Pazindu Shane](https://pazindushane.github.io)
 - [Pep Alonso](https://pepalonso.com) [Software Engineer]
+- [Perrin Yong](https://perrinyong.com/en/) [Software Engineer & Product Builder | AI Agents & Interactive Knowledge Systems]
 - [Peter Kyale](https://studio44.is-a.dev) [Blockchain Developer | Web3]
 - [Peter Oravec](https://peteroravec.com) [Full Stack Developer]
 - [Peter Steinberger](https://steipete.me) [Creator of Openclaw]
