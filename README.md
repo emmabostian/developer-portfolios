@@ -1443,6 +1443,7 @@ This repo can serve as inspiration for your portfolio!
 - [Nico Van Zyl](https://nicovanzyl.com)
 - [Nicolo Rebughini](https://nirebu.com)
 - [Nidal Ghonaim](https://www.nidal.dev) [Full Stack Developer | Designer]
+- [Nidhi Prajapati](https://www.somehowliving.tech) [Software Engineer | AI Agents & Web3]
 - [Nigam Prasad Sahoo](https://nigam-portfolio-2026.web.app) [Android & Full Stack Systems Engineer]
 - [Nihindu Dulavin](https://nihindu-dulavin-portfolio.netlify.app) [Full Stack Developer | Student]
 - [Nihir Praful Shah](https://nihir-mobile-portfolio.vercel.app) [Frontend Developer | Full Stack Developer]
