@@ -2229,6 +2229,7 @@ This repo can serve as inspiration for your portfolio!
 - [Yehia Gewily](https://yehia-gewily.me) [AI Software Engineer]
 - [Yeshwanth Krishna](https://yeshwanth-kr.github.io) [Full Stack Dev]
 - [Yevhen Makes](https://yevhenmakes.com) [Software Developer | mobile & web]
+- [Yiğit Arda Kıdıman](https://www.kidiman.com) [Software Developer | Full Stack & Embedded]
 - [Yoav](https://yoav.xyz)
 - [Yog Prajapati](https://www.yogprajapati.site) [AI/ML Engineer | Full Stack]
 - [Yogender](https://Yogender.me) [AI Systems & Full Stack Developer]
