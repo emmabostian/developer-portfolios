@@ -2213,7 +2213,6 @@ This repo can serve as inspiration for your portfolio!
 - [Yaksh Bambhroliya](https://yakshcore.vercel.app) [Full Stack Developer]
 - [Yared Tekileselassie](https://yared.vercel.app)
 - [Yaroslav Lebedenko](https://portfolio-nailheart.vercel.app)
-- [Yash Banka](https://www.yashbanka.com)
 - [Yash Datir](https://yashdatir.github.io/profile-os)
 - [Yash Johri](https://yash1200.github.io)
 - [Yash Nandvana](https://yashnandvana.in) [Full Stack Developer | Software Engineer]
