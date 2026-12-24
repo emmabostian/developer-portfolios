@@ -2222,7 +2222,7 @@ This repo can serve as inspiration for your portfolio!
 - [Yashita Namdeo](https://yashitanamdeo.github.io)
 - [Yashwanth Patam](https://yashwanth-patam-portfolio.vercel.app) [Backend Developer | Engineer | Freelancer]
 - [Yasir Arfat](https://yasirarfat.com) [YasirOS | Full Stack Software Engineer | AI Engineer]
-- [Yassine Ben Zriouil](https://ybz.vercel.app) [Full Stack-Dev]
+- [Yassine Ben Zriouil](https://yassine.benzriouil.com) [Full Stack-Dev]
 - [Yassine Erradouani](https://yerradouani.me) [Data Engineer | Data Analyst | BI Consultant]
 - [Yassine Oularbi](https://yassineoularbi.github.io)
 - [Yatharth Dixit](https://yath.dev) [Backend/Full Stack Engineer | AI Products]
