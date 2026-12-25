@@ -1609,6 +1609,7 @@ This repo can serve as inspiration for your portfolio!
 - [Priyanshu Chauhan](https://priyanshuportfolioo.netlify.app) [Full Stack Developer]
 - [Priyanshu Ghosh](https://priyanshu-ghosh-seven.vercel.app) [Full Stack Developer]
 - [Priyanshu Singh](https://built-by-priyanshu.netlify.app)
+- [Prodhosh V S](https://prodhosh.me) [Developer & Designer | A 3D Portfolio You Fly]
 - [Pruthviraj Mundargi](https://pruthviraj-guddu.github.io)
 - [Puja Sridhar](https://pujasridhar.github.io) [Interactive Rag-Powered Terminal And Gui Portfolio.]
 - [Purnank Jadhav](https://purnankjadhav-portfolio.vercel.app) [Front-End Engineer]
