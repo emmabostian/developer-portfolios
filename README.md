@@ -540,6 +540,7 @@ This repo can serve as inspiration for your portfolio!
 - [Chanhdai](https://chanhdai.com)
 - [Charan Reddy](https://charanreddy.qzz.io) [Student | Cyber Security]
 - [Charles Degraeuwe](https://charlesdegraeuwe.com) [Student | Full Stack Engineer]
+- [Charles Henry Tinoy](https://charlzk.vercel.app) [Full-Stack & Cross-Platform Software Engineer | Student]
 - [Charles Ouimet](https://ouimet.info) [Backend Developer]
 - [Charles Pustejovsky Iii](https://cpustejovsky.com)
 - [Chetan Mahajan](https://chetanmahajan.vercel.app) [Software Developer]
