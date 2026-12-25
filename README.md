@@ -1601,7 +1601,7 @@ This repo can serve as inspiration for your portfolio!
 - [Pritu Yadav](https://prituyadav.github.io)
 - [Priya Nayak](https://priya180975.github.io/portfolio)
 - [Priyabrata Singh](https://pmanifestoo.vercel.app)[Full Stack Developer | Ux/Ui Designer]
-- [Priyansh Modi](https://priyanshmodi.vercel.app/) [Data Engineer | Python, SQL & Snowflake]
+- [Priyansh Modi](https://priyanshmodi.vercel.app) [Data Engineer | Python, SQL & Snowflake]
 - [Priyanshu Chauhan](https://priyanshuportfolioo.netlify.app) [Full Stack Developer]
 - [Priyanshu Ghosh](https://priyanshu-ghosh-seven.vercel.app) [Full Stack Developer]
 - [Priyanshu Singh](https://built-by-priyanshu.netlify.app)
