@@ -1187,6 +1187,7 @@ This repo can serve as inspiration for your portfolio!
 - [Luca Celebrano](https://lucacelebrano.me) [Medicine & Bioinformatics | Computational Oncology & 3D Twins]
 - [Luca Félix](https://luca-felix.com) [Design System Engineer | Digital Product Designer & Developer]
 - [Luca Lischetti](https://sirlisko.com)
+- [Lucas Comte](https://lucascomte.com) [AI Engineer | Ex-CERN]
 - [Lucas Dantas](https://dantsdev.vercel.app)
 - [Lucas De Moraes](https://devlucas.site) [Full Stack Developer]
 - [Lucas GUELL](https://lucasguell.com) [Full Stack Developer & Data Analyst]
