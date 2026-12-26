@@ -1645,6 +1645,7 @@ This repo can serve as inspiration for your portfolio!
 - [Rahul Kushwaha](https://raahullkushwaha.dev) [Full Stack Developer | Java | Spring Boot]
 - [Rahul Mehta](https://rahulmehta.dev)
 - [Rahul Sawant](http://raalzz.com)
+- [Rahul Sharma](https://rahulknox.cyou) [Web Developer & Cybersecurity | OSINT Builder]
 - [Raj Aryan](https://rajxryan.vercel.app)
 - [Raj Chhalotrte](https://raj-portfolio101.netlify.app)
 - [Raj Kalsariya](https://www.freezemoment.co.uk) [Photographer]
