@@ -112,6 +112,7 @@ This repo can serve as inspiration for your portfolio!
 - [Achint Verma](https://achint.vercel.app) [Full Stack Developer]
 - [Achyut Katiyar](https://www.achyutkatiyar.com) [Full Stack Developer| UI/UX Desginer]
 - [Adam Alston](https://www.adamalston.com)
+- [Adam Mudianto](https://mudiadamz.github.io) [Developer Lead]
 - [Adam Williams](https://adjwilli.github.io)
 - [Adarsh Kumar](https://portfolio-e7gt.onrender.com) [Full Stack Developer | Software Developer]
 - [Adarsh Singh](https://adarshsinghh.vercel.app) [Software Engineer]
@@ -321,6 +322,7 @@ This repo can serve as inspiration for your portfolio!
 - [Anuvab Das](https://anvv.tech) [Full Stack App/Web and Embedded Systems Engineer]
 - [Anwar Ul Haq](https://anwarluck.github.io) [Senior Dynamics 365 CRM & Power Platform Consultant]
 - [Anzhelika Kostyuk](https://a-coderr.github.io/portfolio-website) [Software Developer]
+- [Apoorv Pal](https://apoorvpal.tech) [AI Systems | Backend & Retrieval]
 - [Aradhya Pavan](https://aradhyapavan.github.io) [Full Stack Web Dev & Aspiring Ai / Ml Engineer]
 - [Aradhya Puneeth](https://aradhyapuneeth.github.io) [DevOps Engineer]
 - [Arafat Hossan](https://arafat.com.bd) [Full Stack Developer]
@@ -421,6 +423,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ayush Pradhan](https://ayushpradhan29.netlify.app) [Full Stack Developer | Computer Vision Engineer | Well-versed in modern tech stacks]
 - [Ayush Verma](https://ayush.ca) [Site Reliability & Cloud Infrastructure Engineer | AWS • Azure • Terraform • Kubernetes]
 - [Ayush Yadav](https://ayush-yadav.com) [Software Engineer | Web Apps, Data Pipelines, ML]
+- [Ayushman Mohapatra](https://www.ayushmaninbox.dev) [Full Stack Developer | Founder of Forke & Senvor]
 - [Azaan Suhail](https://personal-portfolio-website-seven-teal.vercel.app)
 - [Azel](https://omargpax.vercel.app) [Software Developer - Full Stack]
 - [Azwad Fawad Hasan](https://azwadfawadhasan.github.io/resume/) [SWE | Researcher | Tech Enthusiast]
@@ -1181,6 +1184,7 @@ This repo can serve as inspiration for your portfolio!
 - [Luca Celebrano](https://lucacelebrano.me) [Medicine & Bioinformatics | Computational Oncology & 3D Twins]
 - [Luca Félix](https://luca-felix.com) [Design System Engineer | Digital Product Designer & Developer]
 - [Luca Lischetti](https://sirlisko.com)
+- [Lucas Comte](https://lucascomte.com) [AI Engineer | Ex-CERN]
 - [Lucas Dantas](https://dantsdev.vercel.app)
 - [Lucas De Moraes](https://devlucas.site) [Full Stack Developer]
 - [Lucas GUELL](https://lucasguell.com) [Full Stack Developer & Data Analyst]
@@ -1638,6 +1642,7 @@ This repo can serve as inspiration for your portfolio!
 - [Rahul Kushwaha](https://raahullkushwaha.dev) [Full Stack Developer | Java | Spring Boot]
 - [Rahul Mehta](https://rahulmehta.dev)
 - [Rahul Sawant](http://raalzz.com)
+- [Rahul Sharma](https://rahulknox.cyou) [Web Developer & Cybersecurity | OSINT Builder]
 - [Raj Aryan](https://rajxryan.vercel.app)
 - [Raj Chhalotrte](https://raj-portfolio101.netlify.app)
 - [Raj Kalsariya](https://www.freezemoment.co.uk) [Photographer]
