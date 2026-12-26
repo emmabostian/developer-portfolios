@@ -114,6 +114,7 @@ This repo can serve as inspiration for your portfolio!
 - [Achint Verma](https://achint.vercel.app) [Full Stack Developer]
 - [Achyut Katiyar](https://www.achyutkatiyar.com) [Full Stack Developer| UI/UX Desginer]
 - [Adam Alston](https://www.adamalston.com)
+- [Adam Mudianto](https://mudiadamz.github.io) [Developer Lead]
 - [Adam Williams](https://adjwilli.github.io)
 - [Adarsh Kumar](https://portfolio-e7gt.onrender.com) [Full Stack Developer | Software Developer]
 - [Adarsh Singh](https://adarshsinghh.vercel.app) [Software Engineer]
