@@ -65,13 +65,11 @@ This repo can serve as inspiration for your portfolio!
 - [Abdul Malik](https://abdulmal1ksy3d.vercel.app) [Student | AI | Homelab | Infrastructure]
 - [Abdul Mannan](https://mannan.io) [Senior Front-end Engineer]
 - [Abdul Mateen](https://abdulmateenzwl.com) [Site Reliability Engineer, Cloud, Solution Architect]
-- [Abdul Momin](https://abdulmomin.dev) [Software Engineer | Full Stack Engineer]
 - [Abdul Quddus](https://quddus.is-a.dev) [Typescript Developer]
 - [Abdul Rahman](https://abdulrahman.id)
 - [Abdul Rauf](https://armujahid.me)
 - [Abdul Rehman Muhammad](https://bugblazer.dev) [Freelance Software Engineer | Business Websites, Web Apps, Discord Bots, AI Code Rescue]
 - [Abdul Rehman Waseem](https://abdulrehmanwaseem.me) [Full Stack Developer | 3D Web Specialist]
-- [Abdul Samad](https://samadd.vercel.app) [Software Developer]
 - [Abdul Wahab Khan](https://wahab-khan.github.io/Abdul-Wahab-Khan) [Mobile Developer]
 - [Abdullah Ahmed](https://abdallaahmed.icu) [Full Stack Developer]
 - [Abdullah Al Monir](https://abdullahalmonir.com) [Full Stack Developer]
@@ -296,7 +294,6 @@ This repo can serve as inspiration for your portfolio!
 - [Ankush Minda](http://ankushminda.com)
 - [Ankush Rathour](https://ankushrathour.com) [Software Engineer | Full Stack Specialist]
 - [Anoop Sonkriya](https://anoopsonkriya.dev) [Full Stack Developer | Web & App]
-- [Anshul Chauhan](https://anshulchauhan.dev) [Full Stack Developer | Ios-Style Portfolio]
 - [Anshul Dev](https://github.com/AnshulGora/portfolio_template_v1) [Software Developer | Web Solutions]
 - [Anshul Gora](https://anshulwork.netlify.app)
 - [Anshul Raman](https://www.anshulraman.com)
@@ -564,7 +561,6 @@ This repo can serve as inspiration for your portfolio!
 - [Christian Kaisermann](https://kaisermann.me)
 - [Christian Toscano](https://achris.me)
 - [Chuck Smith](https://eclecticcoding.com)
-- [Chuckz Okoye](https://chuckzokoye.com)
 - [Chung Nguyen Thanh Chunhthanhde](https://chunhthanhde.github.io)
 - [Cian Goon](https://ciangoon.dev) [Software Engineer, Quant Developer]
 - [Ciro Ciampaglia](https://cirociampaglia.it)
@@ -786,7 +782,6 @@ This repo can serve as inspiration for your portfolio!
 - [Frances Coronel](https://francescoronel.com)
 - [Francis Luz](https://entry.fyi/francisluz) [Founder, Entry | Software Engineer]
 - [Francisco Salido](https://paco.fyi?utm_source=gh) [Software Engineer]
-- [Franck Galliod](https://www.franckwebpro.com) [Full Stack & Webflow Developer]
 - [Franco Ruiz](https://francoruiz.dev) [Staff Frontend Engineer]
 - [Frank Duah](https://frankduah.me) [Full Stack Engineer | AI/ML]
 - [Franklin Castellanos](https://onecastell.github.io)
@@ -1080,7 +1075,6 @@ This repo can serve as inspiration for your portfolio!
 - [Karunika](https://karunika.work)
 - [Kashif Ali Bhatti](https://kashifali.dev) [Software Engineer | Mobile & Web Developer | AI Automation]
 - [Kashif Ali](https://kashifalirajper.vercel.app) [Software Engineer | Full Stack Developer]
-- [Katey Philip](https://portfolio-katey.vercel.app) [Frontend Developer]
 - [Katie Amberg-Johnson](https://kambergjohnson.com) [made with TechFolios]
 - [Katie Haus](https://astro-portfolio-site.netlify.app)
 - [Kaung Myat](https://kgmyat.vercel.app) [Frontend Developer]
@@ -1581,7 +1575,6 @@ This repo can serve as inspiration for your portfolio!
 - [Pramesh Karki](https://karkipramesh.com.np)
 - [Pramuditha Nadun](https://www.pramuditha.is-a.dev) [Software Engineer | Motion Designer]
 - [Pranav Arya](https://pranavarya.in) [Software Engineer]
-- [Pranava Jayanthi Krishna](https://pranavajk.com) [Senior Software Engineer | AI Engineering]
 - [Pranay Bandaru](https://pranaybandaru.vercel.app) [Data Science]
 - [Praneeth Reddy](https://praneeth-portfolio-silk.vercel.app) [Java Backend Developer]
 - [Prarit Sidana](https://praritsidana.com) [AI Engineer | Full Stack Developer]
@@ -1777,7 +1770,6 @@ This repo can serve as inspiration for your portfolio!
 - [Sahil Bhatane](https://sahilbhatane.vercel.app) [Ai/Ml Engineer]
 - [Sahil Kapoor](https://sahilkapoor.com)
 - [Sahil Khan](https://sahil-site-chi.vercel.app) [Full Stack Developer]
-- [Sahil Md](https://macios.vercel.app) [Full Stack Software Engineer | Specialist in AI Integration & Software Development | Freelancer]
 - [Sahil](https://sahil500-portfolio.netlify.app)
 - [Sai Ganesh](https://my-portfolio-iota-mauve-22.vercel.app) [Full Stack Developer, Ui/Ux Designer And Adobe Tools]
 - [Sai Sudheer Dontha](https://github.com/saisudhir14)
