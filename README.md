@@ -426,6 +426,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ayush Pradhan](https://ayushpradhan29.netlify.app) [Full Stack Developer | Computer Vision Engineer | Well-versed in modern tech stacks]
 - [Ayush Verma](https://ayush.ca) [Site Reliability & Cloud Infrastructure Engineer | AWS • Azure • Terraform • Kubernetes]
 - [Ayush Yadav](https://ayush-yadav.com) [Software Engineer | Web Apps, Data Pipelines, ML]
+- [Ayushman Mohapatra](https://www.ayushmaninbox.dev) [Full Stack Developer | Founder of Forke & Senvor]
 - [Azaan Suhail](https://personal-portfolio-website-seven-teal.vercel.app)
 - [Azel](https://omargpax.vercel.app) [Software Developer - Full Stack]
 - [Azwad Fawad Hasan](https://azwadfawadhasan.github.io/resume/) [SWE | Researcher | Tech Enthusiast]
