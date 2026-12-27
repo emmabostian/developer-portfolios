@@ -1656,6 +1656,7 @@ This repo can serve as inspiration for your portfolio!
 - [Raj Kalsariya](https://www.freezemoment.co.uk) [Photographer]
 - [Raj Sharma](https://www.rajsh.in) [Software Engineer]
 - [Rajan Bhattarai](https://cdrrazan.com)
+- [Rajan Rajawat](https://rajanrajawat.in/) [AI Engineer]
 - [Rajekevin](https://rajekevin.fr)
 - [Rajesh Pal](https://rajs.app) [Full Stack Developer | AI Enthusiast]
 - [Rajiv Mahto](https://rajiv-portfolio-dev.vercel.app) [Software Engineer | Python, Django, Automation]
