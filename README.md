@@ -53,6 +53,7 @@ This repo can serve as inspiration for your portfolio!
 - [Aathif Zahir](https://aathifzahir.vercel.app)
 - [Aaweł Szostak](https://pawelszostak.vercel.app) [Full Stack Dev | Freelancer | AI & ML Student]
 - [Aayush Bharti](https://aaabaa-aayush.vercel.app) [Developer | Freelancer | Problem Solver]
+- [Aayush Chaudhary](https://www.aayushmern.in) [Full Stack Developer | AI Integration | DevOps]
 - [Aayush Raj](https://ayushcmd.me) [Full Stack Developer | Problem Solver | AI & ML | React & Node.js Developer]
 - [Aayush Sood](https://www.aayushsood.com)
 - [Abass Alzouma](https://abass.wanecrea.com)
