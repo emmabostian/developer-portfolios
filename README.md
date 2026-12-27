@@ -2202,7 +2202,6 @@ This repo can serve as inspiration for your portfolio!
 
 ## X
 
-
 ## Y
 
 - [Yagyaraj Lodhi](https://yagyaraj.com) [Full Stack AI Developer]
