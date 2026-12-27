@@ -1570,6 +1570,7 @@ This repo can serve as inspiration for your portfolio!
 - [Pramesh Karki](https://karkipramesh.com.np)
 - [Pramuditha Nadun](https://www.pramuditha.is-a.dev) [Software Engineer | Motion Designer]
 - [Pranav Arya](https://pranavarya.in) [Software Engineer]
+- [Pranav Dhabale](https://pranavdhabale.vercel.app) [Research Analyst | Finance Student]
 - [Pranay Bandaru](https://pranaybandaru.vercel.app) [Data Science]
 - [Praneeth Reddy](https://praneeth-portfolio-silk.vercel.app) [Java Backend Developer]
 - [Prarit Sidana](https://praritsidana.com) [AI Engineer | Full Stack Developer]
