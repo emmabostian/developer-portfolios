@@ -30,7 +30,6 @@ This repo can serve as inspiration for your portfolio!
 - [Aabraham James](https://seera.framer.website)
 - [Aabu Sayed](https://aabu-sayed-portfolio.vercel.app) [Software Engineer & Web Developer]
 - [Aadarsh Rai](https://aadarshrai.vercel.app) [AI Engineer]
-- [Aadesh Gurav](https://aadeshgurav.online) [Applied AI Engineer | Python Backend]
 - [Aaditya Domle](https://aadi.is-a.dev) [Full Stack Developer]
 - [Aaftab Vijapura](https://aaftab.is-a.dev)[Full Stack & Frontend Developer]
 - [Aahana Bobade](https://aahanabobade.com) [Software Developer]
@@ -234,6 +233,7 @@ This repo can serve as inspiration for your portfolio!
 - [Aman Kumar Jha](https://Amanbuilds.me) [AI Engineer & Full Stack Developer]
 - [Aman Kumar](https://amankumar.ai) [Product | Ai Engineer]
 - [Aman Mittal](http://amanhimself.dev)
+- [Amaan Patel](https://asyncpixel.dev) [Software Engineering Lead | Backend & AI]
 - [Aman Rai](https://obliviousaman.netlify.app) [Frontend Developer | Vue.js, GSAP Animations, Bilingual English/Japanese Web Apps]
 - [Aman Rawat](https://amanrwt.com) [AI-Native Software Engineer | Frontend Developer]
 - [Aman Shrivastava](https://aman04.netlify.app)
