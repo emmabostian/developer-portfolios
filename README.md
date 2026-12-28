@@ -1561,6 +1561,7 @@ This repo can serve as inspiration for your portfolio!
 - [Poonam Chauhan](https://poo17nam.github.io/profile)
 - [Poorvaj Hinge](https://poorvajhinge.vercel.app) [DevOps and AIOps Software Engineer]
 - [Popuri Sushanth](https://p-sushanth.github.io/Portfolio/) [Full Stack & AI Engineer | Quantum Computing]
+- [Prabin Panta](https://prabinpanta.com.np) [Software Engineer & Poet]
 - [Prabin Sharma](https://prabin-sharma-portfolio.vercel.app) [GenAI Developer | Three.js 72k-Particle Portfolio]
 - [Pradip Chaudhary](https://www.pradipchaudhary.com.np) [Full Stack & Frontend Developer]
 - [Prajwol Karki](https://prajwolkarki.com.np)
