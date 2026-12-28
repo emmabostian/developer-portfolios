@@ -879,6 +879,7 @@ This repo can serve as inspiration for your portfolio!
 - [Harsh Prajapati](https://harsh-prajapati54-github-io.vercel.app) [AI|ML Engineer]
 - [Harsh Singhvi](https://harshsinghvi.com)
 - [Harsh Vardhan Singh](https://hvsingh.vercel.app) [Full Stack Developer]
+- [Harsh Vijay](https://www.harshvijay.com) [Freelance Web Developer | Websites, CRMs, Apps and AI Tools]
 - [Harshendra Prajapati](https://harshendra.web.app) [Creative Developer | MERN Stack & React Native]
 - [Harshith Raj](https://harshithrajbangera.github.io/Portfolio/) [Full Stack Developer]
 - [Harshitha C](https://harshitha-portfolio-fawn.vercel.app) [Software Developer | Java, Spring Boot, React, REST APIs, SQL]
