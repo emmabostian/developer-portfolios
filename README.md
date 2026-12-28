@@ -46,6 +46,7 @@ This repo can serve as inspiration for your portfolio!
 - [Aanand Madhav](https://aanandmadhav.com) [Senior PM | UX]
 - [Aarab Nishchal](https://aarab.vercel.app) [Engineering Student | Full Stack Developer]
 - [Aaron Dunphy](https://aarondunphy.com)
+- [Aarunav Malhotra](https://arunav.in) [Lead Software Engineer | Full-Stack, Platform & Applied AI]
 - [Aaryanna Simonelli](https://ashleighsimonelli.co.uk)
 - [Aashay Wase](https://aashay-dev-ed.develop.my.site.com/AashayWase/s) [Salesforce Developer]
 - [Aashir Khan](https://portfolio-n4sn.vercel.app)
