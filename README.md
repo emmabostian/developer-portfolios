@@ -832,6 +832,7 @@ This repo can serve as inspiration for your portfolio!
 - [Ghoza Nada Iqbal](https://godza.site) [Developer Relations | Smart Contract & Backend Engineer]
 - [Ghulam Ahmed](https://gahmed.com)
 - [Ghulam Mujtaba](https://ghulammujtaba.com)
+- [Gianluca Fiore](https://www.gianlucafiore.it)
 - [Gianluca Galota](https://gianlucagalota.dev)
 - [Gii-DE](https://g-dea.com) [Creative Engineer (AI & Web) | based in Europe]
 - [Gil Itzhaky Gilitz](https://gilitz.com) [Interactive 3D Protfolio Game | Frontend Developer]
