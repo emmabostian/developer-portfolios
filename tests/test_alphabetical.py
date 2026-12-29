@@ -3,6 +3,16 @@ from src import alphabetical
 
 
 class TestAlphabetical(unittest.TestCase):
+    def test_sort_ignores_accents(self):
+        lines = [
+            "## D\n",
+            "- [Dor](https://dor.dev)\n",
+            "- [Doğan](https://dogan.dev)\n",
+            "- [Dongsub](https://dongsub.dev)\n",
+        ]
+        out, _ = alphabetical.sort_lists_alphabetically(lines)
+        self.assertEqual(out, [lines[0], lines[2], lines[3], lines[1]])
+
     def test_trim_and_remove_duplicate(self):
         lines = [
             "- [Name ](https://example.com)\n",

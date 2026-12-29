@@ -1,5 +1,6 @@
 import re
 import json
+import unicodedata
 from collections import defaultdict
 from urllib.parse import urlparse, urlunparse
 
@@ -93,8 +94,6 @@ def validate_section_placement(lines):
     Move any misplaced entries to their correct sections.
     Returns (corrected_lines, moved_count).
     """
-    import unicodedata
-
     header_pattern = re.compile(r"^##\s+([A-Z])$")
     link_pattern = re.compile(r"^-\s+\[([^]]+)\]")
 
@@ -222,6 +221,12 @@ def validate_section_placement(lines):
     return result, moved_count
 
 
+def _accent_insensitive_key(line):
+    """Sort key that ignores accents (e.g. 'Doğan' sorts as 'Dogan')."""
+    decomposed = unicodedata.normalize("NFD", line)
+    return "".join(c for c in decomposed if not unicodedata.combining(c))
+
+
 def sort_lists_alphabetically(lines):
     header_pattern = re.compile(r"^##\s+([A-Z])")
     # Remove a trailing slash from captured http(s) URLs even when the slash is
@@ -241,7 +246,7 @@ def sort_lists_alphabetically(lines):
         header_match = header_pattern.match(line)
         if header_match:
             if current_header and list_items:
-                sorted_lines.extend(sorted(list_items))
+                sorted_lines.extend(sorted(list_items, key=_accent_insensitive_key))
                 list_items = []
             current_header = header_match.group(1)
             sorted_lines.append(line)
@@ -254,12 +259,12 @@ def sort_lists_alphabetically(lines):
                     list_items[-1] += line
                     continue
                 else:
-                    sorted_lines.extend(sorted(list_items))
+                    sorted_lines.extend(sorted(list_items, key=_accent_insensitive_key))
                     list_items = []
             sorted_lines.append(line)
 
     if current_header and list_items:
-        sorted_lines.extend(sorted(list_items))
+        sorted_lines.extend(sorted(list_items, key=_accent_insensitive_key))
 
     return sorted_lines, header_indices
 
