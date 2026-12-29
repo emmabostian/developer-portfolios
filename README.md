@@ -1228,6 +1228,7 @@ This repo can serve as inspiration for your portfolio!
 - [Malik Muhammad Safwan](https://maliksafwan.netlify.app)
 - [Malith Rukshan](https://malith.dev)
 - [Mamoon Siddiqui](https://mamoon-siddiqui.vercel.app)
+- [Manan Patel](https://mananp.vercel.app) [Python Developer]
 - [Manan Kanani](https://manankanani.in) [Full Stack Developer]
 - [Manan Narwal](https://manannarwal.vercel.app) [Full Stack | App | Web]
 - [Manas Singh](https://manassingh.dev) [Full Stack Developer | React, TypeScript, Node.js]
