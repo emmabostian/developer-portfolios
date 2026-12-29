@@ -1076,7 +1076,7 @@ This repo can serve as inspiration for your portfolio!
 - [Karthik Shetty](http://karthikshetty.info) [Software Engineer | Full Stack Developer]
 - [Kartik Gaikwad](https://react-portfolio-fawn-three.vercel.app) [Software Engineer | Full Stack Developer]
 - [Kartik Gautam](https://kartikgautam.com) [SDE 3 | Full Stack Engineer]
-- [Kartik Jain](https://jkartik.in) [‍ Backend Developer | Cybersecurity Enthusiast]
+- [Kartik Jain](https://jkartik.in) [Security Engineer | Backend Developer]
 - [Karunika](https://karunika.work)
 - [Kashif Ali Bhatti](https://kashifali.dev) [Software Engineer | Mobile & Web Developer | AI Automation]
 - [Kashif Ali](https://kashifalirajper.vercel.app) [Software Engineer | Full Stack Developer]
