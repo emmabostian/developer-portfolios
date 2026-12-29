@@ -184,7 +184,6 @@ This repo can serve as inspiration for your portfolio!
 - [Akash Rajpurohit](https://akashrajpurohit.com)
 - [Akash Samanta](https://akashcraft.ca) [Full Stack Developer]
 - [Akash Santra](https://my-portfolio-one-roan-33.vercel.app) [Full Stack Developer | AI & Open Source Contributor]
-- [Akashkumar Jadav](https://akashjadav.com) [Senior Full Stack Developer]
 - [Akhil Pillay](https://akhil-devs-portfolio.vercel.app) [Full Stack Dev | Agentic Systems Architect]
 - [Akhshy Ganesh](https://akhshyganesh.github.io) [Full Stack Developer | Solution Architect]
 - [Akira Yoshiro](https://gungho0619.vercel.app) [Full Stack Developer Web | Blockchain]
