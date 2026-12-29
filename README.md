@@ -14,7 +14,7 @@ This repo can serve as inspiration for your portfolio!
 
 [Developer Portfolios Website](https://6e87v.hatchboxapp.com)
 
-## Current Portfolio Count: 2146
+## Current Portfolio Count: 2172
 
 **Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i)
 | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s)
@@ -46,7 +46,7 @@ This repo can serve as inspiration for your portfolio!
 - [Aanand Madhav](https://aanandmadhav.com) [Senior PM | UX]
 - [Aarab Nishchal](https://aarab.vercel.app) [Engineering Student | Full Stack Developer]
 - [Aaron Dunphy](https://aarondunphy.com)
-- [Aarunav Malhotra](https://arunav.in) [Lead Software Engineer | Full-Stack, Platform & Applied AI]
+- [Aarunav Malhotra](https://arunav.in) [Lead Software Engineer | Full Stack, Platform & Applied AI]
 - [Aaryanna Simonelli](https://ashleighsimonelli.co.uk)
 - [Aashay Wase](https://aashay-dev-ed.develop.my.site.com/AashayWase/s) [Salesforce Developer]
 - [Aashir Khan](https://portfolio-n4sn.vercel.app)
@@ -230,6 +230,7 @@ This repo can serve as inspiration for your portfolio!
 - [Althruist](https://althruist.fyi) [Game Developer]
 - [Alucard](https://dg.aluc.me) [Full Stack Engineer | AI, Founder]
 - [Alvalens](https://www.alvalens.my.id)
+- [Álvaro Rodríguez Saborit](https://www.alvarodriguezsabor.it) [Software Developer | Full Stack & Integrations]
 - [Aman Anku](http://amananku26.github.io)
 - [Aman Bam](https://my-portfolio-d7jf.vercel.app) [Full Stack Developer]
 - [Aman Kumar Jha](https://Amanbuilds.me) [AI Engineer & Full Stack Developer]
@@ -255,6 +256,7 @@ This repo can serve as inspiration for your portfolio!
 - [Anas Boubechra](https://cschad.com)
 - [Anav Chand](https://www.anav.dev) [Software Engineering Student | DevOps & AI Enthusiast.]
 - [Anay Paraswani](https://anayparaswani.dev)
+- [André De Faria](https://andredfaria.github.io)
 - [Andre Nunes Da Silva](https://andresilva.tech) [Software Engineering Student | Backend Engineer]
 - [Andrea Ojeda](https://www.andreaoz.com)
 - [Andrej Sharapov](https://sharapov.dev)
@@ -268,7 +270,6 @@ This repo can serve as inspiration for your portfolio!
 - [Andrey Perestoronin](https://prs2rnn.github.io) [Python Backend Developer]
 - [Andrianaivo Blaise Ismael](https://andrianaivo-ismael.vercel.app/admin)
 - [Andrii Zontov](https://lwjerri.dev)
-- [André De Faria](https://andredfaria.github.io)
 - [Andy Bell](https://andy-bell.design)
 - [Andy Wong](https://www.andy-hk.com) [Full Stack Developer | Mobile App Developer]
 - [Aneeth Kumaar](https://aneethkumaar.is-a.dev) [Graphic Designer | Programmer]
@@ -307,9 +308,9 @@ This repo can serve as inspiration for your portfolio!
 - [Anton Bojko](https://mrtoxas.github.io/cv/portfolio)
 - [Anton Manaev](https://antonmanaev.name) [AI | Full Stack Developer | Designer]
 - [Antonio Ferreiro](https://toniferr.github.io)
+- [Antônio Junior](https://portfolio-antonio-ten.vercel.app)
 - [Antonio Ranivoarison](https://tsioryantonio.vercel.app) [Full Stack Developer & Aspiring AI / Ml Engineer]
 - [Antony Jude Shaman](https://antonyjudeshaman.vercel.app)
-- [Antônio Junior](https://portfolio-antonio-ten.vercel.app)
 - [Anubhav Singh](https://mylivecv.com/mylivecv/pf-anubhav) [Full Stack Developer]
 - [Anugrah Surya Putra](https://downormal.dev) [Mobile Engineer | Flutter & Kotlin Multiplatform]
 - [Anuj Khurana](https://aanujkhurana.github.io) [Software Engineer]
@@ -427,7 +428,6 @@ This repo can serve as inspiration for your portfolio!
 - [Azaan Suhail](https://personal-portfolio-website-seven-teal.vercel.app)
 - [Azel](https://omargpax.vercel.app) [Software Developer - Full Stack]
 - [Azwad Fawad Hasan](https://azwadfawadhasan.github.io/resume/) [SWE | Researcher | Tech Enthusiast]
-- [Álvaro Rodríguez Saborit](https://www.alvarodriguezsabor.it) [Software Developer | Full Stack & Integrations]
 
 ## B
 
@@ -528,6 +528,7 @@ This repo can serve as inspiration for your portfolio!
 - [Cecelia Martinez](http://ceceliacreates.com)
 - [Cedric Karungu](https://cedric-karungu.vercel.app) [Senior Software Engineer]
 - [Cemal Türkcan](https://cemalturkcan.com)
+- [César Gómez](https://cesargomez.dev) [Senior Vue/Nuxt & Full Stack Engineer]
 - [Cesar Gonzalez Anaya](https://www.caesarcode.com.mx/index.html) [Full Stack Developer]
 - [Chaitanya Sai Meka](https://chaitanya-sai-meka.vercel.app) [Full Stack Developer]
 - [Chalwe Chisela](https://chalwe.com) [Senior Software Engineer | Flutter & Go]
@@ -540,7 +541,7 @@ This repo can serve as inspiration for your portfolio!
 - [Chanhdai](https://chanhdai.com)
 - [Charan Reddy](https://charanreddy.qzz.io) [Student | Cyber Security]
 - [Charles Degraeuwe](https://charlesdegraeuwe.com) [Student | Full Stack Engineer]
-- [Charles Henry Tinoy](https://charlzk.vercel.app) [Full-Stack & Cross-Platform Software Engineer | Student]
+- [Charles Henry Tinoy](https://charlzk.vercel.app) [Full Stack & Cross-Platform Software Engineer | Student]
 - [Charles Ouimet](https://ouimet.info) [Backend Developer]
 - [Charles Pustejovsky Iii](https://cpustejovsky.com)
 - [Chetan Mahajan](https://chetanmahajan.vercel.app) [Software Developer]
@@ -583,7 +584,6 @@ This repo can serve as inspiration for your portfolio!
 - [Cristopher Coronado Moreira](https://cristopher-coronado-portfolio.vercel.app/?utm_source=github&utm_medium=repository&utm_campaign=developer-portfolios) [Full Stack Developer | .Net/Angular]
 - [Cui Ding](https://cuierd.github.io)
 - [Custard](https://custard.top/en) [Data Analysis | Product Development]
-- [César Gómez](https://cesargomez.dev) [Senior Vue/Nuxt & Full Stack Engineer]
 
 ## D
 
@@ -630,7 +630,7 @@ This repo can serve as inspiration for your portfolio!
 - [Deepak Chawla](https://deepak-chawla.com)
 - [Deepak Singh](https://deepaksingh.vercel.app)
 - [Deepak Terse](https://deepak-terse.github.io) [Technical Architect & AI Engineer]
-- [Deepender Yadav](https://deepender.edgedrop.app) [AI/ML Engineer | Full-Stack Developer]
+- [Deepender Yadav](https://deepender.edgedrop.app) [AI/ML Engineer | Full Stack Developer]
 - [Deepu Kunjumon](https://deepukunjumon.vercel.app) [Software Developer - PHP | Laravel | Slim | React.js]
 - [Delba](https://delba.dev)
 - [Delvin Khor](https://delvin.portfolio-me.bio)
@@ -771,8 +771,8 @@ This repo can serve as inspiration for your portfolio!
 - [Felipe Schmidt](https://felipeschmidt.me) [Front-End Developer]
 - [Felix Leupold](https://xiel.dev)
 - [Felix Tellmann](https://flext.dev)
-- [Ferhat Saidoun](https://ferhatsn.fr) [Full Stack & DevOps Software Engineer | Kubernetes & Svelte]
 - [Ferhat Ölmez](https://ferhatolmez.vercel.app) [Full Stack Developer | React & Node]
+- [Ferhat Saidoun](https://ferhatsn.fr) [Full Stack & DevOps Software Engineer | Kubernetes & Svelte]
 - [Fernando Morenilla](https://fmorenil.dev) [Front End Developer]
 - [Fidalgo Pedro](http://fidalgo.dev)
 - [Fielding Johnston](https://justfielding.com)
@@ -843,6 +843,7 @@ This repo can serve as inspiration for your portfolio!
 - [Gokul Raja](https://gokul-raja84.github.io)
 - [Gokul Suresh](https://gokulsuresh.vercel.app) [ Project Lead]
 - [Gokul](https://gokul.ink) [Front end Engineer]
+- [Görkem Karamolla](https://gorkemkaramolla.com) [Software Engineer | Full Stack Developer]
 - [Gowtham Sridhar](https://www.gowthamsridhar.com) [AI engineer, HCI Scientist + robots]
 - [Grace Snow](https://gracesnowdesign.co.uk)
 - [Guillermo Navarro](https://gnavarro.dev) [Software Engineer | Full Stack Developer | AWS & SaaS]
@@ -851,7 +852,6 @@ This repo can serve as inspiration for your portfolio!
 - [Gurveerpartap Singh](https://gurveer.vercel.app?utm_source=github) [Full Stack Developer | Intern]
 - [Gustavo Gutierrez](https://gutierrez-cv.vercel.app) [Full Stack/Ai&Ml Developer]
 - [Guyon Emeric](https://emericguyon.com) [Freelance Full Stack Developer]
-- [Görkem Karamolla](https://gorkemkaramolla.com) [Software Engineer | Full Stack Developer]
 
 ## H
 
@@ -926,6 +926,7 @@ This repo can serve as inspiration for your portfolio!
 
 - [Ian Lunn](https://ianlunn.co.uk) [Frontend Developer | Responsive Web Specialist]
 - [Ibrahim Hizlioglu](https://www.ibrahimhizlioglu.com)
+- [Ícaro Galvão](https://icaro0310.github.io) [Senior QA Engineer]
 - [Ifaz Md Zahin](https://ifazzahin.vercel.app) [Full Stack Developer | ML Engineer]
 - [Ignazio Crocchiolo](https://grithat.dev) [CS Student, Former Software Engineer | C, C++, Terminal Tools]
 - [Igor Clauss](https://igorclauss.de) [Full Stack Developer]
@@ -952,7 +953,6 @@ This repo can serve as inspiration for your portfolio!
 - [Istiuqe Ahmed](https://istiuqeahmed.vercel.app) [Front-End Developer]
 - [Ivan Markin](https://curiouseyes.tech) [Full Stack Engineer | React / Vue / Node.js / Electron]
 - [Ivin Titus](https://ivin.site) [Full Stack Engineer]
-- [Ícaro Galvão](https://icaro0310.github.io) [Senior QA Engineer]
 
 ## J
 
@@ -1020,6 +1020,8 @@ This repo can serve as inspiration for your portfolio!
 - [Jiru Gutema](https://jirugutema.vercel.app) [Full Stack Developer, Software Engineer, Backend Developer]
 - [Jithin Vijayan](https://jithin.dev) [Lead Software Engineer / Full Stack Developer (React / Node / Angular / Vue)]
 - [Jo Lienhoop](https://jolienhoop.com)
+- [João Claudio Prestes](https://www.joaoprestes.dev) [Full Stack Developer | ML Engineer]
+- [João Pedro Moreira](https://nayetdet.dev) [Full Stack Developer]
 - [Joaquín Méndez](https://joaquin-mendez.vercel.app) [Full Stack Developer]
 - [Joel Johnson](https://www.joelcjohnson.me) [Full Stack Developer, Software Engineer]
 - [John Doe](https://portfolio-john2.netlify.app)
@@ -1036,20 +1038,18 @@ This repo can serve as inspiration for your portfolio!
 - [Jooeun Lee](https://jooeunlee.com) [Web Developer | UI/UX Designer]
 - [Joop Munguia](https://my-portfolio1-nine-sage.vercel.app) [Full Stack Developer | cybersecurity Enthusiast]
 - [Joseph Thomas Mansilla](https://josephmansilla.github.io/portfolio/) [System Design Engineer | Systems Engineering]
+- [Joséphin Sylvère](https://josephin-sylvere.vercel.app) [Backend Developer]
 - [Joshua Chinwendu](http://joshualine.github.io)
 - [Joshua Izuchukwu](https://joshuaizu.vercel.app)
 - [Joshua Ogo](https://byteprowler.vercel.app) [Full Stack Developer | Frontend Developer]
 - [Joshua Paul](https://joshuapaul.me) [Senior Full Stack & Applied AI Engineer]
 - [Joshua Prini](https://joshuaprini.com) [Full Stack Developer | Software Engineer]
-- [Joséphin Sylvère](https://josephin-sylvere.vercel.app) [Backend Developer]
 - [Joy Biswas](https://joybtw.com) [Backend Developer]
 - [Jozsef Pallagi](https://jozsefpallagi.com) [Full Stack Engineer]
-- [João Claudio Prestes](https://www.joaoprestes.dev) [Full Stack Developer | ML Engineer]
-- [João Pedro Moreira](https://nayetdet.dev) [Full Stack Developer]
 - [Juan Benito](https://juanbenito.vercel.app) [Full Stack Web Developer]
 - [Juan Diaz](https://jpdiaz.dev)
 - [Juan Gomes Macario](https://crashunix.nl) [Senior Full Stack Developer]
-- [Juan Ignacio Werkalec](https://juaniw.com/?utm_source=github&utm_medium=referral&utm_campaign=developer-portfolios) [Senior Full-Stack Engineer, UI-first | React, Next.js, TypeScript]
+- [Juan Ignacio Werkalec](https://juaniw.com/?utm_source=github&utm_medium=referral&utm_campaign=developer-portfolios) [Senior Full Stack Engineer, UI-first | React, Next.js, TypeScript]
 - [Juan Pablo Jimenez](https://juanpablojimenez.dev) [Front-End Developer]
 - [Jubin Ayoob](https://web-portfolio-jubin369.vercel.app)
 - [Judicaël Ahyi](https://judicael-ahyi.com)
@@ -1191,11 +1191,11 @@ This repo can serve as inspiration for your portfolio!
 - [Lucas GUELL](https://lucasguell.com) [Full Stack Developer & Data Analyst]
 - [Lucas Lima](https://lucas-lima.vercel.app)
 - [Luis Cacho](https://luiscachog.io)
+- [Luís Oliveira](https://lo-devpage.netlify.app)
 - [Luis Peche Aparcana](https://luispeche.vercel.app) [Backend & AI Developer | Java, Python & Aws]
 - [Luiz Gustavo Alves](https://www.luizgustavoalves.dev) [Full Stack Developer]
 - [Lukasz Kups](https://lukaszkups.net)
 - [Luke Liukonen](https://liukonen.dev) [Senior Software Engineer | Technical Lead, AI Strategy, Infrastructure]
-- [Luís Oliveira](https://lo-devpage.netlify.app)
 - [Lynx](https://blog.lynxflow.co/en) [AI Engineer | Tech Blogger]
 
 ## M
@@ -1228,9 +1228,9 @@ This repo can serve as inspiration for your portfolio!
 - [Malik Muhammad Safwan](https://maliksafwan.netlify.app)
 - [Malith Rukshan](https://malith.dev)
 - [Mamoon Siddiqui](https://mamoon-siddiqui.vercel.app)
-- [Manan Patel](https://mananp.vercel.app) [Python Developer]
 - [Manan Kanani](https://manankanani.in) [Full Stack Developer]
 - [Manan Narwal](https://manannarwal.vercel.app) [Full Stack | App | Web]
+- [Manan Patel](https://mananp.vercel.app) [Python Developer]
 - [Manas Singh](https://manassingh.dev) [Full Stack Developer | React, TypeScript, Node.js]
 - [Manav Chudasama](https://manav-chudasama.vercel.app) [Full Stack Developer]
 - [Manav Gupta](https://manav-portfolio-lab.vercel.app) [Software Developer | Backend & Cybersecurity]
@@ -1293,7 +1293,7 @@ This repo can serve as inspiration for your portfolio!
 - [Mayurdhvajsinh Jadeja](https://mayurdhvaj.in) [Software Engineer | Backend, AI]
 - [Mbitu James](https://mbitu-portfolio.vercel.app) [Full Stack Developer | Software Developer]
 - [Md Kawsar](https://www.kawsarlog.com) [Python Developer | Web Scraping, Automation, And Development Expert]
-- [Md Mizan] (https://www.md-mizan.vercel.app)
+- [Md Mizan](https://www.md-mizan.vercel.app)
 - [Md Monirujjaman](https://monirujjaman.pro.bd) [Software Engineer | Full Stack Developer]
 - [Md Moniruzzaman Tonoy](https://md-moniruzzaman-tonoy.web.app) [Full Stack Developer]
 - [Md Muhaiminul Islam Shihab](https://muhaiminShihab.github.io) [Software Developer | Php, Laravel, Next.Js, Mysql.]
@@ -1648,7 +1648,7 @@ This repo can serve as inspiration for your portfolio!
 - [Raj Kalsariya](https://www.freezemoment.co.uk) [Photographer]
 - [Raj Sharma](https://www.rajsh.in) [Software Engineer]
 - [Rajan Bhattarai](https://cdrrazan.com)
-- [Rajan Rajawat](https://rajanrajawat.in/) [AI Engineer]
+- [Rajan Rajawat](https://rajanrajawat.in) [AI Engineer]
 - [Rajekevin](https://rajekevin.fr)
 - [Rajesh Pal](https://rajs.app) [Full Stack Developer | AI Enthusiast]
 - [Rajiv Mahto](https://rajiv-portfolio-dev.vercel.app) [Software Engineer | Python, Django, Automation]
@@ -1746,7 +1746,6 @@ This repo can serve as inspiration for your portfolio!
 
 ## S
 
--  [Saeid Doroudi](https://saeiddoroudi.ir)
 - [SE Jihad](https://sejihad.vercel.app) [Full Stack Developer]
 - [SN0VV](https://www.sn0vv.top) [Developer | Three.js and interactive 3D]
 - [Saad Mehmood](https://iamsaadmehmood.com) [Full Stack Software Developer]
@@ -1761,6 +1760,7 @@ This repo can serve as inspiration for your portfolio!
 - [Sachin Kumar](https://sachingg.me) [Cybersecurity Enthusiast]
 - [Sachin Srinivasan](https://s8sachin.github.io)
 - [Sadat Riyad](https://sadatriyad.com) [Software Engineer]
+- [Saeid Doroudi](https://saeiddoroudi.ir)
 - [Safal Narshing Shrestha](https://safalnarshing.com.np) [ML/AI Engineer]
 - [Sagar Adulkar](https://sagar-adulkar.vercel.app)
 - [Sagar Betkar](https://sagarbetkar.netlify.app)
@@ -1799,7 +1799,7 @@ This repo can serve as inspiration for your portfolio!
 - [Saksham Sirohi](https://saksham-sirohi.github.io) [Software Engineer | Open Source | Full Stack]
 - [Sakshi Hanwat](https://sakshi-portfolio-eta-swart.vercel.app) [Java Full Stack Developer]
 - [Sakshi Jaiswal](https://sakshi.is-cool.dev) [Full Stack Developer | Next.Js | Ui/Ux]
-- [Sakshi Patel](https://myportfolio-six-inky-10.vercel.app) [Full Stack Developer | Typescript, flutter & Ui/Ux ]
+- [Sakshi Patel](https://myportfolio-six-inky-10.vercel.app) [Full Stack Developer | Typescript, flutter & Ui/Ux]
 - [Salih Karakuş](https://karakus.me) [Software Engineer]
 - [Salsabeel Ibrahim](https://salsabeelibrahim.com) [Full Stack Developer & Software Engineer]
 - [Sam Foreman](https://samforeman.me) [Computational Scientist]
@@ -2092,6 +2092,7 @@ This repo can serve as inspiration for your portfolio!
 - [Uday Khalsa](https://udaykhalsa.dev) [Full Stack Engineer & Solution Architect]
 - [Uday Lunawat](https://udaylunawat.github.io)
 - [Uday](https://portfoliov3-puce.vercel.app) [React, Typescript, Tailwindcss, Node.Js]
+- [Uğur Atmaca](https://uguratmacacv.web.app)
 - [Ujjal Sigdel](https://www.ujjalsigdel.com.np)
 - [Ujjwal Shukla](https://ujjwalportfolio2.vercel.app)[Full Stack Developer | Ui/Ux Designer]
 - [Ujjwal Soni](https://ujjwalsoni-portfolio.vercel.app) [Full Stack Developer]
@@ -2108,7 +2109,6 @@ This repo can serve as inspiration for your portfolio!
 - [Utsav Ghimire](https://www.utsavghimire.com.np)
 - [Utsav Gupta](https://portfolio-84ka.vercel.app) [AI & LLM Automation Developer]
 - [Uygar Polat](https://uygarpolat.com) [Software Engineer]
-- [Uğur Atmaca](https://uguratmacacv.web.app)
 
 ## V
 
@@ -2143,7 +2143,7 @@ This repo can serve as inspiration for your portfolio!
 - [Vedas Dixit](https://vedas-desktop.vercel.app)
 - [Veerendra Dwivedi](https://veerendra-portfolio-seven.vercel.app) [ DevOps Engineer]
 - [Vertanzil](https://vertanzil.github.io)
-- [Vibhav Patel](https://vibhavpatel.site) [Full-Stack Web Development| Student]
+- [Vibhav Patel](https://vibhavpatel.site) [Full Stack Web Development| Student]
 - [Vibhor Arya](https://vibhorarya12.vercel.app)
 - [Victor Vento](https://victorvento.net) [Software Developer | .NET and JavaScript]
 - [Vidushan Chooriyakumaran](https://vidu.sh/an)
