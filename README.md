@@ -333,6 +333,7 @@ This repo can serve as inspiration for your portfolio!
 - [Areeb Ahmed](https://areebahmed-portfolio.netlify.app)
 - [Aref Shalchi](https://arefshalchi.com) [iOS Developer | Mobile Developer]
 - [Arhaan Siddiquee](https://arhaan-dev.vercel.app) [Full Stack Developer]
+- [Arhum Bashir](https://arhumjb.com) [Senior Software Engineer / Tech Lead | Observability, Telemetry & AI]
 - [Ariel Andrade](https://sudoariel.github.io)
 - [Aries Chang](https://ariesjchang.com) [Software Engineer]
 - [Arjad Gohar](https://arjad-portfolio.netlify.app) [Full Stack Developer]
