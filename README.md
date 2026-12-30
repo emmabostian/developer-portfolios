@@ -1178,7 +1178,7 @@ This repo can serve as inspiration for your portfolio!
 - [Lisa Blunt](https://lisablunt.github.io)
 - [Lithira Thulnith](https://wltweerasinghe.com) [Full Stack Developer | AI Builder]
 - [Liz Lam](https://lizlam.github.io)
-- [Loic Duong](https://www.loicduong.dev)
+- [Loc Duong](https://locdp.com) [Senior Software Engineer | AI Tools, Claude API, Local LLMs, Agent Skills]
 - [Long Do](https://longpdo.github.io)
 - [Loránd Kiss](https://lorandkissdev.github.io/github-portfolio)
 - [Louey Lahwel](https://forkfolio.dev/loueylahwel) [Data Engineer]
