@@ -2080,6 +2080,7 @@ This repo can serve as inspiration for your portfolio!
 - [Tomás Martinez](https://tomasmartinez.xyz)
 - [Tomáš Đinh](https://tomasdinh.cz) [Full Stack Developer]
 - [Torben Korb](https://www.digital-creative.de)
+- [Touhidul Islam Rukon](https://www.rukon.dev) [Full Stack Developer | IT Systems & Operations]
 - [Travis Fischer](https://transitivebullsh.it)
 - [Triet Thai](https://katatnt.github.io/portfolio/) [Senior DevOps Engineer]
 - [Trisha Darure](https://trishadar.github.io/Portfolio/#about) [Full Stack Engineer]
