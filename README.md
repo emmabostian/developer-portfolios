@@ -798,6 +798,7 @@ This repo can serve as inspiration for your portfolio!
 - [Franklin Ohaegbulam](https://frankiefab.netlify.app)
 - [Freddy Mcloughlan](https://mcloughlan.com) [Backend Developer]
 - [Frederic Henri](https://cloud06.io)
+- [Frederick Garner Wibowo](https://frederick-gw.vercel.app) [Technical Consultant & DevSecOps Engineer]
 - [Furkan Kapukaya](https://furkankapukayaa.github.io)
 
 ## G
