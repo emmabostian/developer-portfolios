@@ -2065,6 +2065,7 @@ This repo can serve as inspiration for your portfolio!
 - [Thinh Ngo](https://thinhcorner.com)
 - [Thomas David](https://thomas-david-portfolio.netlify.app)
 - [Thomas Havlik](https://thavlik.dev) [Software Architect | Medical Student]
+- [Thorsten Boock](https://codegy.de) [Freelance Software Developer | Workflow Automation, Backend & AWS]
 - [Thuany Paula Kamers](https://thuanykamers.github.io/portfolio/) [Junior Developer & IT Support | Cybersecurity Enthusiast]
 - [Tiago Hermano](https://tiagohermano.dev)
 - [Tiago Leite](https://www.tiagocreator.com)
