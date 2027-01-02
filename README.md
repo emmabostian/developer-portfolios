@@ -1122,6 +1122,7 @@ This repo can serve as inspiration for your portfolio!
 - [Khulile Nzimande](https://khulilen.github.io/Portfolio-Website/) [Software Developer]
 - [Khushboo Mundada](https://khushm.netlify.app) [Data Scientist]
 - [Khushi Khurana](https://www.khushikhurana.tech) [AI & ML Engineer]
+- [Killian Herzer](https://killianherzer.com/en) [Freelance Software Engineer | Web, Apps & 3D]
 - [Kim Carl Macapayad](https://kcmacapayad-portfolio.vercel.app) [Computer Engineer | SEO-Focused Front-End Developer]
 - [Kimkorng Mao](https://kimkorngmao.com)
 - [Kiran Poudel](https://pkiran.com.np)
